@@ -37,11 +37,11 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 **Acceptance criteria:** `src/DrawKit.Core/DrawKit.Core.csproj`, `CHANGELOG.md`, `ArchitecturalMilestones.md` e estrutura inicial presentes; ZIP íntegro; criação documentada. Não implica tipos C# nem testes.
 
-**Milestone Status:** Not Started
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-01 | | | DrawKit.Core — criação de projeto | src/DrawKit.Core/ |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | DrawKit.Core — criação de projeto | src/DrawKit.Core/ |
 
 ## Milestone M1 — Solution governance and delivery conventions
 

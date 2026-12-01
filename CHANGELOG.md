@@ -1,6 +1,6 @@
 # Changelog — DrawKit
 
-Registo de alterações **realizadas** à solução. Identificadores sequenciais, entradas em ordem inversa e datas no formato YYYY-MM-DD.
+Registo de alterações **efetivamente realizadas** na solução. As entradas têm identificadores sequenciais, apresentam-se em ordem inversa e usam datas YYYY-MM-DD. Cada entrada identifica um único ficheiro principal; `ArchitecturalMilestones.md` pode surgir em segundo lugar quando também tenha sido alterado nesse evento, independentemente do tipo de alteração. Ver [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md).
 
 ## Record Format
 
@@ -10,7 +10,7 @@ Registo de alterações **realizadas** à solução. Identificadores sequenciais
 | **Date** | Data real do evento. |
 | **Author** | Autor da alteração, quando identificado. |
 | **Type** | Tipo de alteração. |
-| **Document** | Ficheiro ou âmbito afetado. |
+| **Document** | Um ficheiro principal; opcionalmente `; ArchitecturalMilestones.md` quando o registo também muda. |
 | **Impact** | Nível de impacto. |
 | **Description** | Alteração efetivamente realizada e estado de validação. |
 
@@ -26,6 +26,8 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 12 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Atualizado o catálogo de entregas para assinalar `04-DrawKit.Core-01.zip` como realizada, sem alterar a numeração local de DrawKit. |
+| 11 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [DrawKit.sln](DrawKit.sln); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Adicionado o primeiro projeto `DrawKit.Core` à solução; concluído o registo de criação em M2. Os registos locais e o ficheiro `.csproj` pertencem à entrega `04-DrawKit.Core-01.zip`. |
 | 10 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Corrected | [CHANGELOG.md](CHANGELOG.md) | Correction | Reorganizadas as entradas históricas das entregas 01 e 02 em eventos individuais por ficheiro, sem agrupar ficheiros principais nem modificar os ZIPs já entregues. Entrega `03-DrawKit-03.zip`. |
 | 9 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Formalizada a regra de um ficheiro principal por evento e a associação facultativa de `ArchitecturalMilestones.md` para qualquer tipo de alteração quando o registo muda; concluído M3. Entrega `03-DrawKit-03.zip`. |
 | 8 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado atual e a próxima entrega prevista após a formalização da convenção. Entrega `03-DrawKit-03.zip`. |

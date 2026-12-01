@@ -4,11 +4,11 @@ Solução C#/.NET 10 destinada a uma biblioteca gráfica extensível, motivada i
 
 ## Orientação arquitetural
 
-O futuro núcleo será independente da tecnologia de apresentação. Estão previstos, sem estarem ainda criados, `DrawKit.Core`, `DrawKit.Drawing2D`, `DrawKit.Rendering.Wpf` e `DrawKit.Compatibility`. A biblioteca poderá evoluir para outros backends e desenho 3D. O primeiro backend gráfico previsto utiliza WPF e renderização híbrida vetorial/rasterizada.
+O futuro núcleo será independente da tecnologia de apresentação. Foi criado `DrawKit.Core`; continuam previstos `DrawKit.Drawing2D`, `DrawKit.Rendering.Wpf` e `DrawKit.Compatibility`. A biblioteca poderá evoluir para outros backends e desenho 3D. O primeiro backend gráfico previsto utiliza WPF e renderização híbrida vetorial/rasterizada.
 
 ## Estado atual
 
-Esta segunda entrega contém **somente a solução e a documentação global**. A pasta `src/` está vazia. Nenhum projeto ou tipo C# foi ainda criado, compilado ou validado.
+A quarta entrega introduz `src/DrawKit.Core/`, como biblioteca .NET 10 sem dependência de WPF, e os seus registos iniciais. Ainda não existem tipos C# implementados nem compilação ou testes executados.
 
 ## Documentação e gestão
 
@@ -23,4 +23,8 @@ Esta segunda entrega contém **somente a solução e a documentação global**. 
 
 `02-DrawKit-02.zip`: documentação das convenções e formalização dos registos e entregas.
 
-A próxima entrega prevista, `03-DrawKit.Core-01.zip`, criará o primeiro projeto; ainda não foi realizada.
+`03-DrawKit-03.zip`: regra de granularidade das entradas do CHANGELOG e normalização do histórico global.
+
+`04-DrawKit.Core-01.zip`: criação efetiva do projeto `DrawKit.Core` e dos seus registos.
+
+A próxima entrega prevista, `05-DrawKit.Core-02.zip`, documentará o namespace `Geometry` (ainda não realizada).

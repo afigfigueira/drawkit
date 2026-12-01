@@ -15,11 +15,11 @@ A solução `DrawKit` é tratada como um projeto para fins de numeração, hist�
 | 01 | DrawKit | 01 | `01-DrawKit-01.zip` | Realizada |
 | 02 | DrawKit | 02 | `02-DrawKit-02.zip` | Realizada |
 | 03 | DrawKit | 03 | `03-DrawKit-03.zip` | Realizada |
-| 04 | DrawKit.Core | 01 | `04-DrawKit.Core-01.zip` | Prevista, não realizada |
+| 04 | DrawKit.Core | 01 | `04-DrawKit.Core-01.zip` | Realizada |
 
 **Classificação:** alterar `DrawKit.sln`, `README.md`, `Docs/CodingConventions.md`, `Docs/DeliveryAndRecords.md` ou os registos da raiz constitui alteração de âmbito `DrawKit`. Alterar um ficheiro próprio de um projeto constitui alteração desse projeto. Se uma tarefa tiver alterações materiais em vários âmbitos, devem ser separadas em entregas consecutivas com âmbito explícito.
 
-Os arquivos são **fotografias cumulativas da solução**. Os projetos ainda não criados não são inseridos antecipadamente. Nas entregas 01, 02 e 03, `src/` está vazia.
+Os arquivos são **fotografias cumulativas da solução**. Os projetos ainda não criados não são inseridos antecipadamente. Nas entregas 01, 02 e 03, `src/` está vazia; a entrega 04 introduz `DrawKit.Core`.
 
 ## 2. Registos
 

@@ -1,0 +1,31 @@
+# Changelog — DrawKit.Core
+
+Regista apenas eventos efetivamente realizados neste projeto. Identificadores sequenciais e apresentação em ordem inversa. A coluna `Document` identifica um ficheiro principal; pode acrescentar `; ArchitecturalMilestones.md` quando o registo de trabalho também é alterado. Ver `../../Docs/DeliveryAndRecords.md`.
+
+## Record Format
+
+| Column | Description |
+|---|---|
+| **#** | Identificador sequencial do evento. |
+| **Date** | Data real, YYYY-MM-DD. |
+| **Author** | Autor evidenciado. |
+| **Type** | Tipo da alteração. |
+| **Document** | Um ficheiro principal, opcionalmente associado a [ArchitecturalMilestones.md](ArchitecturalMilestones.md). |
+| **Impact** | Major, Minor, Editorial, Repository, Correction. |
+| **Description** | Efeito real e limitações de validação. |
+
+## Change Types
+
+Created, Completed, Updated, Extended, Corrected, Refactored, Renamed, Moved, Deprecated, Removed, Superseded, Reviewed, Validated.
+
+## Impact Levels
+
+Major, Minor, Editorial, Repository, Correction.
+
+## Entries
+
+| # | Date | Author | Type | Document | Impact | Description |
+|---|---|---|---|---|---|---|
+| 3 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [CHANGELOG.md](CHANGELOG.md) | Repository | Criado o registo local de alterações, com uma entrada por ficheiro principal. Entrega `04-DrawKit.Core-01.zip`. |
+| 2 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o registo local; M0 concluído quanto à criação estrutural e M1 reservado à documentação Geometry. Entrega `04-DrawKit.Core-01.zip`. |
+| 1 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [DrawKit.Core.csproj](DrawKit.Core.csproj); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o projeto .NET 10 independente de WPF, com estrutura inicial de diretórios; estado de trabalho M0 concluído. Ainda sem classes, compilação ou testes. Entrega `04-DrawKit.Core-01.zip`. |
