@@ -8,11 +8,11 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Acceptance criteria:** `Geometry/Docs/README.md` criado com especificação arquitetural e registo atualizado. A aprovação da arquitetura é independente da mera criação do ficheiro.
 
-**Milestone Status:** Not Started
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-01 | | | [README.md](Geometry/Docs/README.md) — Geometry namespace | Geometry/Docs/README.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [README.md](Geometry/Docs/README.md) — Geometry namespace | Geometry/Docs/README.md |
 
 ## Milestone M0 — Project foundation
 

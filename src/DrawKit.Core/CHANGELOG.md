@@ -26,6 +26,7 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 4 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Geometry/Docs/README.md](Geometry/Docs/README.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criada a especificação arquitetural de `DrawKit.Core.Geometry`, incluindo propósito, limites, dependências, exemplos conceptuais e critérios de validação; concluído o registo de trabalho M1 relativo à criação documental, sem aprovação do desenho nem implementação C#. Entrega `05-DrawKit.Core-02.zip`. |
 | 3 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [CHANGELOG.md](CHANGELOG.md) | Repository | Criado o registo local de alterações, com uma entrada por ficheiro principal. Entrega `04-DrawKit.Core-01.zip`. |
 | 2 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o registo local; M0 concluído quanto à criação estrutural e M1 reservado à documentação Geometry. Entrega `04-DrawKit.Core-01.zip`. |
 | 1 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [DrawKit.Core.csproj](DrawKit.Core.csproj); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o projeto .NET 10 independente de WPF, com estrutura inicial de diretórios; estado de trabalho M0 concluído. Ainda sem classes, compilação ou testes. Entrega `04-DrawKit.Core-01.zip`. |
