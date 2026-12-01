@@ -12,7 +12,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-01 | | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — implementação e validação | Geometry/DrawPoint2D.cs |
+| S | 2026-12-01 | 2026-12-01 | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — implementação e validação | Geometry/DrawPoint2D.cs |
 
 ## Milestone M2 — DrawPoint2D object specification
 

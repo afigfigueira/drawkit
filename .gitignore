@@ -1,1 +1,325 @@
+## .gitignore para Visual Studio 2026 (.NET / C# / C++)
+## Baseado no template oficial VisualStudio.gitignore, ajustado para VS 2026
+
+# ----------------------------------------------------------------------
+# Ficheiros específicos do utilizador
+# ----------------------------------------------------------------------
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ----------------------------------------------------------------------
+# Pasta de estado do Visual Studio (índices, cache, layout)
+# ----------------------------------------------------------------------
 .vs/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ----------------------------------------------------------------------
+# Resultados de compilação
+# ----------------------------------------------------------------------
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Output de MSBuild
+msbuild.log
+msbuild.err
+msbuild.wrn
+msbuild.binlog
+*.binlog
+
+# ----------------------------------------------------------------------
+# Testes
+# ----------------------------------------------------------------------
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+TestResults/
+.runsettings.user
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Live Unit Testing
+*.lutconfig
+ServiceFabricBackup/
+
+# ----------------------------------------------------------------------
+# .NET Core / .NET moderno
+# ----------------------------------------------------------------------
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+# Pacotes NuGet restaurados
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+.nuget/
+# Mantém a configuração do NuGet, se existir
+!nuget.config
+!NuGet.config
+
+# Publicação
+PublishScripts/
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+# Mantém perfis de publicação partilhados, se desejar:
+# !Properties/PublishProfiles/*.pubxml
+
+# ----------------------------------------------------------------------
+# ASP.NET / Blazor / Web
+# ----------------------------------------------------------------------
+wwwroot/lib/
+node_modules/
+**/wwwroot/dist/
+*.Server.csproj.user
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+secrets.json
+launchSettings.json.user
+.env
+.env.local
+
+# ----------------------------------------------------------------------
+# Entity Framework
+# ----------------------------------------------------------------------
+*.mdf
+*.ldf
+*.ndf
+*.sdf
+*.mdb
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+App_Data/*.mdf
+App_Data/*.ldf
+
+# ----------------------------------------------------------------------
+# Ficheiros gerados por compiladores e ferramentas
+# ----------------------------------------------------------------------
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+*.idb
+*.exp
+*.lib
+*.dll.config.user
+
+# Ficheiros C/C++ de debug e profiling
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.dotCover
+
+# ----------------------------------------------------------------------
+# Visual Studio: cache, diagnósticos e IntelliSense
+# ----------------------------------------------------------------------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+_TeamCity*
+*.ncb
+*.aps
+*.opendb
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.sln.iml
+.idea/
+*.ide
+*.ide-shm
+*.ide-wal
+.cr/personal
+*.CodeAnalysisLog.xml
+*.code-workspace
+
+# CodeLens, Copilot e ferramentas de IA (estado local)
+.copilot/
+.vs-copilot/
+*.copilotsession
+
+# Ficheiros de diagnóstico
+*.diagsession
+*.dmp
+*.mdmp
+
+# ----------------------------------------------------------------------
+# Cobertura de código / análise
+# ----------------------------------------------------------------------
+*.dotCover
+.axoCover/*
+!.axoCover/settings.json
+CodeCoverage/
+*.sarif
+*.sonarqube/
+.sonarqube/
+.scannerwork/
+
+# Ficheiros de análise estática
+*.[Cc]ache
+!?*.[Cc]ache/
+
+# ----------------------------------------------------------------------
+# Docker / Containers
+# ----------------------------------------------------------------------
+**/.dockerignore.user
+docker-compose.override.yml
+.docker/
+
+# ----------------------------------------------------------------------
+# Azure / Cloud
+# ----------------------------------------------------------------------
+csx/
+*.build.csdef
+ecf/
+rcf/
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+*.appx
+*.appxbundle
+*.appxupload
+*.azurefunctions/
+local.settings.json
+.azure/
+
+# ----------------------------------------------------------------------
+# MAUI / Xamarin / Mobile
+# ----------------------------------------------------------------------
+*.apk
+*.aab
+*.ipa
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+Resources/Raw/*.local
+.android/
+.ios/
+
+# ----------------------------------------------------------------------
+# Unity / Jogos (se aplicável)
+# ----------------------------------------------------------------------
+# [Ll]ibrary/
+# [Tt]emp/
+# [Uu]ser[Ss]ettings/
+
+# ----------------------------------------------------------------------
+# Python / Node (projetos mistos)
+# ----------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ----------------------------------------------------------------------
+# Backups, ficheiros temporários e do sistema operativo
+# ----------------------------------------------------------------------
+*.bak
+*.BAK
+*.orig
+*.rej
+*~
+~$*
+*.swp
+*.swo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups de migração de projetos (VS)
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+ServiceFabricBackup/
+*.rptproj.bak
+*.mdf.bak
+
+# Visual Studio Code (projetos partilhados com VS)
+.history/
+*.vsix
+
+# ----------------------------------------------------------------------
+# Outros
+# ----------------------------------------------------------------------
+# Ficheiros de licença e chaves (nunca devem ir para o repositório)
+*.pfx
+*.p12
+*.snk
+*.key
+*.pem
+*.publishsettings
+
+# Resultados de benchmarks (BenchmarkDotNet)
+BenchmarkDotNet.Artifacts/
+
+# Gerados por ferramentas de documentação
+docs/_site/
+_site/
