@@ -14,11 +14,12 @@ A solução `DrawKit` é tratada como um projeto para fins de numeração, hist�
 |---|---|---|---|---|
 | 01 | DrawKit | 01 | `01-DrawKit-01.zip` | Realizada |
 | 02 | DrawKit | 02 | `02-DrawKit-02.zip` | Realizada |
-| 03 | DrawKit.Core | 01 | `03-DrawKit.Core-01.zip` | Prevista, não realizada |
+| 03 | DrawKit | 03 | `03-DrawKit-03.zip` | Realizada |
+| 04 | DrawKit.Core | 01 | `04-DrawKit.Core-01.zip` | Prevista, não realizada |
 
 **Classificação:** alterar `DrawKit.sln`, `README.md`, `Docs/CodingConventions.md`, `Docs/DeliveryAndRecords.md` ou os registos da raiz constitui alteração de âmbito `DrawKit`. Alterar um ficheiro próprio de um projeto constitui alteração desse projeto. Se uma tarefa tiver alterações materiais em vários âmbitos, devem ser separadas em entregas consecutivas com âmbito explícito.
 
-Os arquivos são **fotografias cumulativas da solução**. Os projetos ainda não criados não são inseridos antecipadamente. Em ambas as entregas 01 e 02, `src/` está vazia.
+Os arquivos são **fotografias cumulativas da solução**. Os projetos ainda não criados não são inseridos antecipadamente. Nas entregas 01, 02 e 03, `src/` está vazia.
 
 ## 2. Registos
 
@@ -27,6 +28,18 @@ Os documentos `CHANGELOG.md` e `ArchitecturalMilestones.md` existem na raiz da s
 O CHANGELOG regista eventos efetivamente realizados, com identificadores próprios, data, autor, tipo, documento, impacto e descrição. Entradas em ordem inversa. Tipos: Created, Completed, Updated, Extended, Corrected, Refactored, Renamed, Moved, Deprecated, Removed, Superseded, Reviewed, Validated. Impactos: Major, Minor, Editorial, Repository, Correction.
 
 Os milestones identificam âmbito, critérios de aceitação, tarefas, datas e estados `O` (Open), `S` (Started), `C` (Completed). Os milestones **e os registos dentro de cada milestone** são apresentados em ordem inversa.
+
+### 2.1. Granularidade das entradas do CHANGELOG
+
+Cada entrada da tabela `Entries` identifica **exatamente um ficheiro principal** no campo `Document`. É proibido agrupar dois ficheiros principais na mesma entrada, mesmo que tenham sido alterados na mesma entrega (por exemplo, `DrawPoint2D.cs; README.md` ou `DrawPoint2D.cs; DrawPoint3D.cs`). Cada ficheiro principal alterado exige o seu próprio evento e identificador sequencial.
+
+**Única associação adicional permitida:** `filename.ext; ArchitecturalMilestones.md` quando o mesmo evento também envolve uma alteração efetiva ao registo de milestones do âmbito correspondente. Esta associação é permitida para **qualquer tipo de evento**, incluindo `Created`, `Updated`, `Corrected`, `Validated` e `Completed`; por exemplo, na transição do estado `S` para `C`. Não é obrigatória sempre que se cria um ficheiro; apenas se justifica quando o registo de milestones também é atualizado no mesmo evento.
+
+`ArchitecturalMilestones.md` também pode ser o único documento principal de uma entrada, quando a alteração diz respeito exclusivamente ao planeamento. Uma atualização sem mudança do registo não deve incluir a associação. A regra aplica-se igualmente aos CHANGELOGs da solução `DrawKit` e de todos os projetos.
+
+A coluna `Document` deve conter um caminho relativo identificável (e, quando útil, uma ligação Markdown). Uma entrada regista um único evento real, não uma declaração de conclusão presumida. A alteração dos registos pode acompanhar uma entrega de outro âmbito sem alterar a contagem local de ZIPs.
+
+### 2.2. Relação entre eventos e entregas
 
 O número local da entrega não é necessariamente o número de uma entrada do CHANGELOG: uma entrega pode registar vários eventos. A inclusão de informação de acompanhamento nos registos globais de uma entrega de projeto não altera, por si só, o âmbito dessa entrega.
 

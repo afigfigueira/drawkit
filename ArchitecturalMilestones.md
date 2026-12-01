@@ -18,6 +18,19 @@ Este registo acompanha o trabalho planeado e realizado na solução DrawKit. Os 
 
 A conclusão do trabalho não implica aprovação arquitetural, compilação nem validação de código.
 
+## Milestone M3 — Changelog event granularity
+
+**Work scope:** Formalizar a granularidade de uma entrada por ficheiro principal e a associação facultativa ao registo de milestones para qualquer tipo de evento; normalizar o CHANGELOG global já existente.
+
+**Acceptance criteria:** A regra está expressa em `Docs/DeliveryAndRecords.md`; cada entrada do CHANGELOG corrente tem um único ficheiro principal; as entradas históricas das entregas 01 e 02 foram desagregadas sem alterar os ZIPs anteriores; a pasta `src/` permanece vazia; arquivo íntegro. Não implica aprovação arquitetural externa.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [CHANGELOG.md](CHANGELOG.md) — normalização de entradas | CHANGELOG.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) — granularidade de eventos | Docs/DeliveryAndRecords.md |
+
 ## Milestone M2 — First project foundation
 
 **Work scope:** Criar o projeto `DrawKit.Core` e registos locais numa entrega específica do projeto.
@@ -40,8 +53,8 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | Convenções de programação | [Docs/CodingConventions.md](Docs/CodingConventions.md) |
-| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | Regras de entregas e registos | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [CodingConventions.md](Docs/CodingConventions.md) — Convenções de programação | Docs/CodingConventions.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) — Regras de entregas e registos | Docs/DeliveryAndRecords.md |
 
 ## Milestone M0 — Solution foundation
 
@@ -53,4 +66,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | Fundação da solução sem projetos | [DrawKit.sln](DrawKit.sln); [README.md](README.md); [CHANGELOG.md](CHANGELOG.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md); src/ |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) — registo global | ArchitecturalMilestones.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [CHANGELOG.md](CHANGELOG.md) — registo global | CHANGELOG.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [README.md](README.md) — apresentação da solução | README.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [DrawKit.sln](DrawKit.sln) — solução sem projetos | DrawKit.sln |

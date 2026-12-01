@@ -26,5 +26,16 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
-| 2 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/CodingConventions.md](Docs/CodingConventions.md); [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md); [README.md](README.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Formalizadas as convenções C#, a documentação prévia de namespaces e tipos, a gestão dos registos e o esquema `NN-Âmbito-nn.zip`, tratando DrawKit como âmbito próprio. Entrega `02-DrawKit-02.zip`. `src/` permanece vazio; compilação não aplicável. |
-| 1 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [DrawKit.sln](DrawKit.sln); [README.md](README.md); [CHANGELOG.md](CHANGELOG.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md); `src/` | Repository | Criada a estrutura inicial da solução, sem projetos, e os dois registos globais. Entrega `01-DrawKit-01.zip`. Verificada a estrutura do arquivo; compilação não executada. |
+| 10 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Corrected | [CHANGELOG.md](CHANGELOG.md) | Correction | Reorganizadas as entradas históricas das entregas 01 e 02 em eventos individuais por ficheiro, sem agrupar ficheiros principais nem modificar os ZIPs já entregues. Entrega `03-DrawKit-03.zip`. |
+| 9 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Formalizada a regra de um ficheiro principal por evento e a associação facultativa de `ArchitecturalMilestones.md` para qualquer tipo de alteração quando o registo muda; concluído M3. Entrega `03-DrawKit-03.zip`. |
+| 8 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado atual e a próxima entrega prevista após a formalização da convenção. Entrega `03-DrawKit-03.zip`. |
+| 7 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizadas as referências às convenções e ao estado da solução na entrega `02-DrawKit-02.zip`. |
+| 6 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criadas as regras de numeração global/local, âmbito e histórico; atualizado o registo de M1. Entrega `02-DrawKit-02.zip`. |
+| 5 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/CodingConventions.md](Docs/CodingConventions.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criadas as convenções de tipos explícitos, `new(...)` e documentação prévia; atualizado o registo de M1. Entrega `02-DrawKit-02.zip`. |
+| 4 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o registo global de planeamento e estados para a fundação da solução. Entrega `01-DrawKit-01.zip`. |
+| 3 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [CHANGELOG.md](CHANGELOG.md) | Repository | Criado o registo global de alterações. Entrega `01-DrawKit-01.zip`. |
+| 2 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [README.md](README.md) | Repository | Criada a apresentação da solução e da sua motivação. Entrega `01-DrawKit-01.zip`. |
+| 1 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [DrawKit.sln](DrawKit.sln) | Repository | Criada a solução sem projetos. A pasta `src/` foi deixada vazia. Entrega `01-DrawKit-01.zip`. |
+
+
+
