@@ -8,7 +8,7 @@ O futuro núcleo será independente da tecnologia de apresentação. Foi criado 
 
 ## Estado atual
 
-A quarta entrega introduz `src/DrawKit.Core/`, como biblioteca .NET 10 sem dependência de WPF, e os seus registos iniciais. Ainda não existem tipos C# implementados nem compilação ou testes executados.
+A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo compilação e testes pendentes. A Entrega 08 formaliza o planeamento do projeto de testes, do script de validação local e da recolha de relatórios; não introduz código nem testes adicionais.
 
 ## Documentação e gestão
 
@@ -16,6 +16,7 @@ A quarta entrega introduz `src/DrawKit.Core/`, como biblioteca .NET 10 sem depen
 - [ArchitecturalMilestones.md](ArchitecturalMilestones.md): planeamento e progresso global.
 - [Docs/CodingConventions.md](Docs/CodingConventions.md): convenções C# (tipos explícitos, `new(...)`).
 - [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md): regras globais e locais de numeração, entregas e registos.
+- [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md): plano de testes automatizados e validação no computador local.
 
 ## Entregas oficiais
 
@@ -27,4 +28,12 @@ A quarta entrega introduz `src/DrawKit.Core/`, como biblioteca .NET 10 sem depen
 
 `04-DrawKit.Core-01.zip`: criação efetiva do projeto `DrawKit.Core` e dos seus registos.
 
-A próxima entrega prevista, `05-DrawKit.Core-02.zip`, documentará o namespace `Geometry` (ainda não realizada).
+`05-DrawKit.Core-02.zip`: documentação arquitetural de `Geometry`.
+
+`06-DrawKit.Core-03.zip`: especificação técnica de `DrawPoint2D`.
+
+`07-DrawKit.Core-04.zip`: implementação de `DrawPoint2D` (compilação e testes pendentes).
+
+`08-DrawKit-04.zip`: planeamento global de testes, scripts e validação local.
+
+A próxima entrega prevista é `09-DrawKit.Core.Tests-01.zip`, destinada à criação do projeto de testes.

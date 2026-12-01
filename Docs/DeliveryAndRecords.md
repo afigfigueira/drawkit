@@ -16,6 +16,10 @@ A solução `DrawKit` é tratada como um projeto para fins de numeração, hist�
 | 02 | DrawKit | 02 | `02-DrawKit-02.zip` | Realizada |
 | 03 | DrawKit | 03 | `03-DrawKit-03.zip` | Realizada |
 | 04 | DrawKit.Core | 01 | `04-DrawKit.Core-01.zip` | Realizada |
+| 05 | DrawKit.Core | 02 | `05-DrawKit.Core-02.zip` | Realizada |
+| 06 | DrawKit.Core | 03 | `06-DrawKit.Core-03.zip` | Realizada |
+| 07 | DrawKit.Core | 04 | `07-DrawKit.Core-04.zip` | Realizada |
+| 08 | DrawKit | 04 | `08-DrawKit-04.zip` | Realizada |
 
 **Classificação:** alterar `DrawKit.sln`, `README.md`, `Docs/CodingConventions.md`, `Docs/DeliveryAndRecords.md` ou os registos da raiz constitui alteração de âmbito `DrawKit`. Alterar um ficheiro próprio de um projeto constitui alteração desse projeto. Se uma tarefa tiver alterações materiais em vários âmbitos, devem ser separadas em entregas consecutivas com âmbito explícito.
 
@@ -54,3 +58,9 @@ O número local da entrega não é necessariamente o número de uma entrada do C
 ## 4. Reinício
 
 Os arquivos produzidos nas experiências anteriores não fazem parte desta nova sequência. Não são reutilizados como estados históricos oficiais.
+
+## 5. Preparação dos testes e validação externa
+
+A Entrega 07 (`07-DrawKit.Core-04.zip`) é a última entrega válida antes da introdução do planeamento de testes; a anterior Entrega 08 experimental está excluída. O processo de testes é definido em [ValidationWorkflow.md](ValidationWorkflow.md). O projeto de testes, os seus documentos, o código de teste e o script de validação serão entregues separadamente e registados como realizados apenas quando existirem.
+
+A compilação e os testes serão executados no computador do utilizador. Os ficheiros `Build.log`, `Build.binlog`, `Tests.trx` e `ValidationSummary.md` constituem evidências a interpretar após a execução; não se regista `Validated` nem se concluem milestones de validação sem evidências.

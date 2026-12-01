@@ -18,6 +18,48 @@ Este registo acompanha o trabalho planeado e realizado na solução DrawKit. Os 
 
 A conclusão do trabalho não implica aprovação arquitetural, compilação nem validação de código.
 
+## Milestone M6 — Local compilation, automated tests and evidence assessment
+
+**Work scope:** Executar a compilação e os testes no computador local, recolher evidências, analisar resultados e corrigir eventuais falhas.
+
+**Acceptance criteria:** Relatórios de compilação e testes efetivamente recebidos e analisados; critérios de aceitação de `DrawPoint2D` comprovados ou falhas documentadas e corrigidas; nenhuma validação presumida.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-01 | | | [ValidationSummary.md](TestReports/ValidationSummary.md) — Análise dos resultados e eventual conclusão da validação | TestReports/ValidationSummary.md |
+| O | 2026-12-01 | | | Compilação e execução dos testes em ambiente local | TestReports/ |
+
+## Milestone M5 — Automated test infrastructure and execution scripts
+
+**Work scope:** Criar o projeto `DrawKit.Core.Tests` e os seus registos, documentação de `Geometry`, especificação e implementação dos testes de `DrawPoint2D` e script reprodutível de execução.
+
+**Acceptance criteria:** Cada elemento tem a sua entrega e registo apropriados; testes P2D-001–P2D-017 com resultados esperados definidos e implementados; script de execução e relatório documentados; revisão estática efetuada antes de solicitar execução local. O milestone não comprova execução.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-01 | | | [RunValidation.ps1](Scripts/RunValidation.ps1) — Script e documentação da execução local | Scripts/RunValidation.ps1 |
+| O | 2026-12-01 | | | [DrawPoint2DTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs) — Testes automatizados de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs |
+| O | 2026-12-01 | | | [DrawPoint2DTests.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md) — Especificação individual de DrawPoint2DTests | tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md |
+| O | 2026-12-01 | | | [README.md](tests/DrawKit.Core.Tests/Geometry/Docs/README.md) — Documentação de Geometry para testes | tests/DrawKit.Core.Tests/Geometry/Docs/README.md |
+| O | 2026-12-01 | | | [Tests.csproj](tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj) — Criação do projeto e registos próprios | tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj |
+
+## Milestone M4 — Test strategy and external validation planning
+
+**Work scope:** Formalizar a estratégia de testes automatizados, a execução de compilação e testes em Visual Studio 2026/.NET 10, os relatórios e o calendário de entregas; manter intacto o projeto `DrawKit.Core` nesta etapa.
+
+**Acceptance criteria:** `Docs/ValidationWorkflow.md` criado; `Docs/DeliveryAndRecords.md` atualizado com a sequência oficial e a política de evidências; registos globais em ordem inversa. Sem criação de testes, código ou relatórios de execução.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) — Regras de entrega e evidência de validação | Docs/DeliveryAndRecords.md |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [ValidationWorkflow.md](Docs/ValidationWorkflow.md) — Estratégia de testes e validação local | Docs/ValidationWorkflow.md |
+
 ## Milestone M3 — Changelog event granularity
 
 **Work scope:** Formalizar a granularidade de uma entrada por ficheiro principal e a associação facultativa ao registo de milestones para qualquer tipo de evento; normalizar o CHANGELOG global já existente.

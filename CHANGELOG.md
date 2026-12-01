@@ -26,6 +26,9 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 15 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Atualizada a sequência oficial até `08-DrawKit-04.zip` e a política de evidências de validação externa; M4 concluído, M5 e M6 por iniciar. |
+| 14 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Planeados testes automatizados, relatórios de compilação e testes e fases de execução local. Criados os milestones M4–M6; a conclusão de M4 corresponde apenas ao planeamento. Entrega `08-DrawKit-04.zip`. |
+| 13 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado oficial da solução após a Entrega 07 e o encaminhamento da fase de testes na Entrega 08. |
 | 12 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Atualizado o catálogo de entregas para assinalar `04-DrawKit.Core-01.zip` como realizada, sem alterar a numeração local de DrawKit. |
 | 11 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [DrawKit.sln](DrawKit.sln); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Adicionado o primeiro projeto `DrawKit.Core` à solução; concluído o registo de criação em M2. Os registos locais e o ficheiro `.csproj` pertencem à entrega `04-DrawKit.Core-01.zip`. |
 | 10 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Corrected | [CHANGELOG.md](CHANGELOG.md) | Correction | Reorganizadas as entradas históricas das entregas 01 e 02 em eventos individuais por ficheiro, sem agrupar ficheiros principais nem modificar os ZIPs já entregues. Entrega `03-DrawKit-03.zip`. |
