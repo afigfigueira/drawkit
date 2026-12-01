@@ -2,6 +2,30 @@
 
 Registo de planeamento e execução do projeto. Milestones e registos de trabalho apresentados em **ordem inversa**. Datas em YYYY-MM-DD. Os estados `O`, `S`, `C` significam Open, Started e Completed; a conclusão de um registo não implica compilação, aprovação arquitetural ou validação funcional.
 
+## Milestone M3 — DrawPoint2D implementation and validation
+
+**Work scope:** Implementar `Geometry/DrawPoint2D.cs` segundo a especificação individual, documentar a API pública em XML e validar compilação e cenários de teste.
+
+**Acceptance criteria:** Contrato analisado, código implementado e compilado em `net10.0` sem dependências de interface gráfica; testes P2D-001 a P2D-017 executados e registados. A mera criação do código não conclui este milestone.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-01 | | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — implementação e validação | Geometry/DrawPoint2D.cs |
+
+## Milestone M2 — DrawPoint2D object specification
+
+**Work scope:** Criar a documentação individual do tipo geométrico `DrawPoint2D`, incluindo responsabilidades, API, invariantes, erros, exemplos, limitações e critérios de teste.
+
+**Acceptance criteria:** `Geometry/Docs/DrawPoint2D.md` criado, com contrato detalhado e cenários de validação, e registos atualizados. A conclusão deste milestone **não representa aprovação do contrato, compilação nem execução de testes**.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-01 | 2026-12-01 | 2026-12-01 | [DrawPoint2D.md](Geometry/Docs/DrawPoint2D.md) — especificação individual | Geometry/Docs/DrawPoint2D.md |
+
 ## Milestone M1 — Geometry namespace documentation
 
 **Work scope:** Documentar o propósito, responsabilidades, dependências, limitações, extensões e critérios de validação do namespace `DrawKit.Core.Geometry`, antes de criar qualquer tipo geométrico.

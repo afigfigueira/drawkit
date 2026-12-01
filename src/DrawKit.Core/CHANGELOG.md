@@ -26,6 +26,7 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 5 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Geometry/Docs/DrawPoint2D.md](Geometry/Docs/DrawPoint2D.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criada a especificação completa de `DrawPoint2D` com contratos, invariantes, exemplos C#, limitações e testes P2D-001 a P2D-017; concluído apenas o registo documental M2, mantendo M3 aberto e a aprovação e validação pendentes. Entrega `06-DrawKit.Core-03.zip`. |
 | 4 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Geometry/Docs/README.md](Geometry/Docs/README.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criada a especificação arquitetural de `DrawKit.Core.Geometry`, incluindo propósito, limites, dependências, exemplos conceptuais e critérios de validação; concluído o registo de trabalho M1 relativo à criação documental, sem aprovação do desenho nem implementação C#. Entrega `05-DrawKit.Core-02.zip`. |
 | 3 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [CHANGELOG.md](CHANGELOG.md) | Repository | Criado o registo local de alterações, com uma entrada por ficheiro principal. Entrega `04-DrawKit.Core-01.zip`. |
 | 2 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Created | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o registo local; M0 concluído quanto à criação estrutural e M1 reservado à documentação Geometry. Entrega `04-DrawKit.Core-01.zip`. |
