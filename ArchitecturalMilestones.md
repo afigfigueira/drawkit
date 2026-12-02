@@ -37,7 +37,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 **Acceptance criteria:** Cada elemento tem a sua entrega e registo apropriados; testes P2D-001–P2D-017 com resultados esperados definidos e implementados; script de execução e relatório documentados; revisão estática efetuada antes de solicitar execução local. O milestone não comprova execução.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 | O | 2026-12-01 | | | [DrawPoint2DTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs) — Testes automatizados de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs |
 | O | 2026-12-01 | | | [DrawPoint2DTests.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md) — Especificação individual de DrawPoint2DTests | tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md |
 | O | 2026-12-01 | | | [README.md](tests/DrawKit.Core.Tests/Geometry/Docs/README.md) — Documentação de Geometry para testes | tests/DrawKit.Core.Tests/Geometry/Docs/README.md |
-| O | 2026-12-01 | | | [Tests.csproj](tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj) — Criação do projeto e registos próprios | tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj |
+| O | 2026-12-02 | 2026-12-02 | 2026-12-02 | [Tests.csproj](tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj) — Criação do projeto e registos próprios | tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj |
 
 ## Milestone M4 — Test strategy and external validation planning
 

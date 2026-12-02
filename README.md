@@ -8,7 +8,7 @@ O futuro núcleo será independente da tecnologia de apresentação. Foi criado 
 
 ## Estado atual
 
-A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo compilação e testes pendentes. A Entrega 08 formaliza o planeamento do projeto de testes, do script de validação local e da recolha de relatórios; não introduz código nem testes adicionais.
+A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo compilação e testes pendentes. A Entrega 08 formalizou o planeamento dos testes e da validação local. A Entrega 09 criou e integrou `DrawKit.Core.Tests`, sem implementar ou executar testes.
 
 ## Documentação e gestão
 
@@ -35,5 +35,7 @@ A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo c
 `07-DrawKit.Core-04.zip`: implementação de `DrawPoint2D` (compilação e testes pendentes).
 
 `08-DrawKit-04.zip`: planeamento global de testes, scripts e validação local.
+
+`09-DrawKit.Core.Tests-01.zip`: criação e integração do projeto de testes `DrawKit.Core.Tests`.
 
 A próxima entrega prevista é `09-DrawKit.Core.Tests-01.zip`, destinada à criação do projeto de testes.
