@@ -26,6 +26,7 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 5 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Geometry/Docs/DrawPoint2DTests.md](Geometry/Docs/DrawPoint2DTests.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Especificados individualmente os cenários P2D-001 a P2D-017, incluindo resultados esperados, variações e distinção entre testes unitários e validação de compilação; tarefa documental M2 passou de O para C. Código de teste e execução pendentes. Entrega `11-DrawKit.Core.Tests-03.zip`. |
 | 4 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Geometry/Docs/README.md](Geometry/Docs/README.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Documentada a arquitetura do namespace de testes Geometry, com responsabilidades, estratégias, convenções, limites e critérios de aceitação; tarefa arquitetural de M2 passou de O para C. Sem testes implementados ou executados. Entrega `10-DrawKit.Core.Tests-02.zip`. |
 | 3 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [CHANGELOG.md](CHANGELOG.md) | Repository | Criado o registo de alterações do projeto de testes, sem eventos de validação. Entrega `09-DrawKit.Core.Tests-01.zip`. |
 | 2 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Criado o plano local para a documentação, implementação e revisão dos testes. Entrega `09-DrawKit.Core.Tests-01.zip`. |

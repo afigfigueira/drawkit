@@ -38,12 +38,12 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Documentos criados com contratos, cobertura, cenários, resultados esperados, limitações e dependências; cada documento entregue separadamente.
 
-**Milestone Status:** In Progress
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-02 | | | [DrawPoint2DTests.md](Geometry/Docs/DrawPoint2DTests.md) — Especificação individual dos testes de DrawPoint2D | Geometry/Docs/DrawPoint2DTests.md |
-| O | 2026-12-02 | 2026-12-02 | 2026-12-02 | [README.md](Geometry/Docs/README.md) — Documentação arquitetural dos testes Geometry | Geometry/Docs/README.md |
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.md](Geometry/Docs/DrawPoint2DTests.md) — Especificação individual dos testes de DrawPoint2D | Geometry/Docs/DrawPoint2DTests.md |
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [README.md](Geometry/Docs/README.md) — Documentação arquitetural dos testes Geometry | Geometry/Docs/README.md |
 
 ## Milestone M1 — Project foundation
 
