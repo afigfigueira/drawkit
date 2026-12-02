@@ -24,6 +24,7 @@ A solução `DrawKit` é tratada como um projeto para fins de numeração, hist�
 | 10 | DrawKit.Core.Tests | 02 | `10-DrawKit.Core.Tests-02.zip` | Realizada |
 | 11 | DrawKit.Core.Tests | 03 | `11-DrawKit.Core.Tests-03.zip` | Realizada |
 | 12 | DrawKit.Core.Tests | 04 | `12-DrawKit.Core.Tests-04.zip` | Realizada |
+| 13 | DrawKit.Core.Tests | 05 | `13-DrawKit.Core.Tests-05.zip` | Realizada |
 
 **Classificação:** alterar `DrawKit.sln`, `README.md`, `Docs/CodingConventions.md`, `Docs/DeliveryAndRecords.md` ou os registos da raiz constitui alteração de âmbito `DrawKit`. Alterar um ficheiro próprio de um projeto constitui alteração desse projeto. Se uma tarefa tiver alterações materiais em vários âmbitos, devem ser separadas em entregas consecutivas com âmbito explícito.
 

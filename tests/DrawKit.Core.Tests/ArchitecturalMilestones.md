@@ -14,11 +14,11 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Revisão estática documentada; configuração e critérios de execução definidos, sem presumir que os testes foram executados.
 
-**Milestone Status:** Not Started
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-02 | | | [DrawPoint2DTests.Review.md](Geometry/Docs/DrawPoint2DTests.Review.md) — Revisão estática e preparação | Geometry/Docs/DrawPoint2DTests.Review.md |
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.Review.md](Geometry/Docs/DrawPoint2DTests.Review.md) — Revisão estática e preparação | Geometry/Docs/DrawPoint2DTests.Review.md |
 
 ## Milestone M3 — DrawPoint2D automated test implementation
 
