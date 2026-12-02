@@ -4,12 +4,12 @@
 
 Definir um processo reprodutível no qual a documentação, o código, os testes automatizados, os scripts e a interpretação das evidências são preparados no desenvolvimento da DrawKit, enquanto a compilação e a execução dos testes são realizadas no computador do utilizador (Visual Studio 2026 / .NET 10).
 
-**Estado após a Entrega 14:** o projeto de testes, a documentação, os testes automatizados e o script PowerShell estão criados. A compilação e a execução local continuam pendentes; não existem ainda relatórios reais de validação.
+**Estado após a Entrega 15:** a primeira execução local referente à Entrega 14 foi recebida e analisada: compilação sem erros/avisos e 30/30 testes aprovados. O relatório está em `Docs/ValidationEvidence/2026-11-08-Delivery14.md`. A análise final de P2D-017 e do milestone M6 continua pendente. O launcher CMD `Scripts/RunValidation.bat` foi acrescentado na Entrega 15; a sua própria execução ainda não foi testada.
 
 ## 2. Origem, entregas e responsabilidades
 
 - Ponto de partida oficial: `07-DrawKit.Core-04.zip`. A antiga Entrega 08 (`08-DrawKit.Core-05.zip`) não integra a sequência oficial.
-- Entrega atual: `14-DrawKit-05.zip`, de âmbito global `DrawKit`; `09` a `13` criaram e documentaram o projeto e os testes; esta entrega acrescenta o script de execução.
+- Entrega atual: `15-DrawKit-06.zip`, de âmbito global `DrawKit`; `09` a `13` criaram e documentaram o projeto e os testes, `14` acrescentou o script PowerShell, e `15` regista a primeira evidência local e acrescenta o launcher CMD.
 - Cada entrega é uma fotografia cumulativa da solução, e mantém a sequência global e a sequência local do âmbito.
 - O assistente define os contratos, prepara o projeto de testes, a sua documentação, os testes unitários, os scripts e as correções.
 - O computador local compila e executa, produzindo resultados rastreáveis. O utilizador fornece o ZIP da solução com os relatórios. O assistente analisa-os antes de registar validações.
@@ -41,6 +41,7 @@ DrawKit/
 │   │       └── DrawPoint2DTests.md
 │   ├── CHANGELOG.md
 │   └── ArchitecturalMilestones.md
+├── Scripts/RunValidation.bat
 ├── Scripts/RunValidation.ps1
 └── TestReports/                 # Criada localmente na primeira execução
     └── YYYYMMDDTHHMMSSfffZ-XXXXXXXX/
@@ -82,7 +83,7 @@ Se a política de execução impedir o script, ajustar a política apenas no pro
 
 Depois da execução, verificar `ValidationSummary.md`, `Build.console.log` e `Tests.console.log`, além dos relatórios MSBuild/TRX. O resumo identifica os contadores `total`, `passed` e `failed` do TRX quando disponíveis, mas não substitui a sua análise. Um erro de compilação bloqueia deliberadamente os testes.
 
-Os resultados ainda não foram obtidos neste ambiente; a primeira execução deverá ser realizada no computador local.
+A primeira execução local do script PowerShell foi realizada para a Entrega 14. Os resultados efetivos estão documentados em `Docs/ValidationEvidence/2026-11-08-Delivery14.md`. A validação do launcher BAT da Entrega 15 permanece por executar.
 
 ## 6. Recolha e análise de evidências
 
@@ -103,3 +104,23 @@ Os eventos do `CHANGELOG.md` mantêm um único ficheiro principal por entrada. �
 ## 8. Critérios para iniciar a validação
 
 A validação local só é solicitada após a criação, documentação, implementação e revisão estática do projeto de testes e do script de execução. Os resultados do computador local são analisados posteriormente; não se criam eventos `Validated` antecipadamente.
+
+## 9. Execução a partir de CMD ou terminal do Visual Studio
+
+A partir da raiz da solução, executar numa única linha:
+
+```cmd
+Scripts\RunValidation.bat 15-DrawKit-06.zip
+```
+
+Opcionalmente, indicar a configuração no segundo argumento:
+
+```cmd
+Scripts\RunValidation.bat 15-DrawKit-06.zip Release
+```
+
+O `RunValidation.bat` localiza o script PowerShell por `%~dp0` (pasta do próprio BAT), pelo que não depende do diretório corrente. O primeiro argumento é `DeliveryId`; se omitido, o resumo regista `Nao indicado`. A configuração é `Debug` por omissão ou `Release`. O BAT chama `powershell.exe -NoProfile -ExecutionPolicy Bypass -File`, sem modificar permanentemente a política de execução do sistema, e **propaga o código de saída** do PowerShell. A primeira execução deste BAT ainda não tem evidência local; até lá, apenas a sua estrutura foi inspecionada.
+
+## 10. Primeira evidência recebida
+
+O ZIP `14-DrawKit-05-RunValidation-Out.zip` contém relatórios reais da execução da Entrega 14. A compilação terminou com 0 erros e 0 avisos, o TRX inclui 30 testes executados e aprovados, e ambos os processos terminaram com código `0`. A avaliação completa está em [2026-12-02-Delivery14.md](ValidationEvidence/2026-12-02-Delivery14.md). A validação de exemplos P2D-017 e o fecho de M6 continuam sujeitos à comprovação dos critérios correspondentes.

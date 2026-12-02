@@ -24,12 +24,12 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 **Acceptance criteria:** Relatórios de compilação e testes efetivamente recebidos e analisados; critérios de aceitação de `DrawPoint2D` comprovados ou falhas documentadas e corrigidas; nenhuma validação presumida.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-01 | | | [ValidationSummary.md](TestReports/ValidationSummary.md) — Análise dos resultados e eventual conclusão da validação | TestReports/ValidationSummary.md |
-| O | 2026-12-01 | | | Compilação e execução dos testes em ambiente local | TestReports/ |
+| S | 2026-12-02 | 2026-12-02 | | [2026-12-02-Delivery14.md](Docs/ValidationEvidence/2026-12-02-Delivery14.md) — Avaliação final dos critérios de P2D-016/P2D-017 e conclusão da validação | Docs/ValidationEvidence/2026-12-02-Delivery14.md |
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [2026-12-02-Delivery14.md](Docs/ValidationEvidence/2026-12-02-Delivery14.md) — Receção e análise inicial dos resultados da compilação e testes locais (Entrega 14) | Docs/ValidationEvidence/2026-12-02-Delivery14.md
 
 ## Milestone M5 — Automated test infrastructure and execution scripts
 
@@ -41,6 +41,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
+| C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [RunValidation.bat](Scripts/RunValidation.bat) — Launcher CMD da validação local | Scripts/RunValidation.bat |
 | C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [RunValidation.ps1](Scripts/RunValidation.ps1) — Script e documentação da execução local | Scripts/RunValidation.ps1 |
 | C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.Review.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.Review.md) — Revisão estática dos testes de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.Review.md |
 | C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs) — Testes automatizados de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs |

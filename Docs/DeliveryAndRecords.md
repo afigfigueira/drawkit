@@ -26,6 +26,7 @@ A solução `DrawKit` é tratada como um projeto para fins de numeração, hist�
 | 12 | DrawKit.Core.Tests | 04 | `12-DrawKit.Core.Tests-04.zip` | Realizada |
 | 13 | DrawKit.Core.Tests | 05 | `13-DrawKit.Core.Tests-05.zip` | Realizada |
 | 14 | DrawKit | 05 | `14-DrawKit-05.zip` | Realizada |
+| 15 | DrawKit | 06 | `15-DrawKit-06.zip` | Realizada |
 
 **Classificação:** alterar `DrawKit.sln`, `README.md`, `Docs/CodingConventions.md`, `Docs/DeliveryAndRecords.md` ou os registos da raiz constitui alteração de âmbito `DrawKit`. Alterar um ficheiro próprio de um projeto constitui alteração desse projeto. Se uma tarefa tiver alterações materiais em vários âmbitos, devem ser separadas em entregas consecutivas com âmbito explícito.
 
@@ -70,3 +71,5 @@ Os arquivos produzidos nas experiências anteriores não fazem parte desta nova 
 A Entrega 07 (`07-DrawKit.Core-04.zip`) é a última entrega válida antes da introdução do planeamento de testes; a anterior Entrega 08 experimental está excluída. O processo de testes é definido em [ValidationWorkflow.md](ValidationWorkflow.md). O projeto de testes, os seus documentos, o código de teste e o script de validação serão entregues separadamente e registados como realizados apenas quando existirem.
 
 A compilação e os testes serão executados no computador do utilizador. Os ficheiros `Build.log`, `Build.binlog`, `Tests.trx` e `ValidationSummary.md` constituem evidências a interpretar após a execução; não se regista `Validated` nem se concluem milestones de validação sem evidências.
+
+**Entrega 15:** registo de evidência da primeira execução local da Entrega 14, atualização do fluxo de validação e criação de `Scripts/RunValidation.bat` para invocação no CMD com `DeliveryId` parametrizável e preservação do código de saída. A associação aos relatórios originais faz-se pelo documento `Docs/ValidationEvidence/2026-12-02-Delivery14.md`.
