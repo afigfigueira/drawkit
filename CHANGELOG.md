@@ -26,6 +26,8 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 21 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Atualizada a sequência cumulativa com `10-DrawKit.Core.Tests-02.zip`; numeração local de DrawKit preservada. |
+| 20 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [tests/DrawKit.Core.Tests/Geometry/Docs/README.md](tests/DrawKit.Core.Tests/Geometry/Docs/README.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Criada a documentação arquitetural dos testes Geometry; concluída a tarefa respetiva do milestone global M5. O milestone mantém-se In Progress; código e testes não executados. Entrega `10-DrawKit.Core.Tests-02.zip`. |
 | 19 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Adicionada a Entrega `09-DrawKit.Core.Tests-01.zip` ao catálogo global, sem alterar a numeração local de DrawKit. |
 | 18 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado da solução e a sequência das entregas após a criação do projeto de testes. |
 | 17 | 2026-12-01 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [DrawKit.sln](DrawKit.sln); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Repository | Integrado `DrawKit.Core.Tests` na solução; concluído o registo estrutural de M5, que passou a In Progress. Testes e validação ainda não iniciados. Entrega `09-DrawKit.Core.Tests-01.zip`. |
