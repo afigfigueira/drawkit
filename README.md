@@ -53,3 +53,5 @@ A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo c
 A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execução local da Entrega 14 foi recebida e analisada; ver `Docs/ValidationEvidence/2026-12-02-Delivery14.md`. A conclusão global de M6 e o critério de integração P2D-017 permanecem pendentes. O novo launcher BAT ainda não foi executado localmente.
 
 `16-DrawKit-07.zip`: revisão estática de conformidade dos exemplos de DrawPoint2D; validação funcional P2D-017 pendente.
+
+`17-DrawKit.Core.Tests-06.zip`: especificação dos testes de conformidade dos exemplos de DrawPoint2D (P2D-017); implementação e execução pendentes.

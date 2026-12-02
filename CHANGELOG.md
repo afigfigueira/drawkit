@@ -26,6 +26,9 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 46 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado da solução após a especificação dos testes dos exemplos; sem novas execuções. |
+| 45 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega cumulativa 17 no catálogo oficial, sem alterar a sequência local DrawKit. |
+| 44 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Criada especificação de conformidade EX-P2D-6.1–6.7; registada em M6 global a conclusão documental, mantendo em curso a execução/validação de P2D-017. Entrega `17-DrawKit.Core.Tests-06.zip`. |
 | 43 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado após revisão estática P2D-017 na Entrega `16-DrawKit-07.zip`; validação individual dos exemplos ainda pendente. |
 | 42 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega `16-DrawKit-07.zip`, revisão de evidências globais sem alterar projeto de produção ou testes. |
 | 41 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md](Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Documentada avaliação estática dos sete exemplos e concluída essa tarefa no M6; verificação compilável P2D-017 permanece em S. Nenhum teste executado nesta entrega. |

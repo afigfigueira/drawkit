@@ -8,6 +8,31 @@ Milestones e registos de trabalho em ordem inversa, datas em `YYYY-MM-DD`.
 
 A conclusão da criação documental ou do projeto não implica compilação, execução dos testes ou validação da biblioteca.
 
+## Milestone M6 — DrawPoint2D example conformance test implementation
+
+**Work scope:** Implementar os sete testes EX-P2D-6.1 a EX-P2D-6.7 em `Geometry/DrawPoint2DExamplesTests.cs`, após a especificação individual, e documentar a respetiva revisão estática.
+
+**Acceptance criteria:** Testes rastreáveis à documentação de produção, sem dependência gráfica e sem efeitos globais não restaurados; não implica execução local.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-02 | | | [DrawPoint2DExamplesTests.Review.md](Geometry/Docs/DrawPoint2DExamplesTests.Review.md) — Revisão estática dos testes dos exemplos | Geometry/Docs/DrawPoint2DExamplesTests.Review.md |
+| O | 2026-12-02 | | | [DrawPoint2DExamplesTests.cs](Geometry/DrawPoint2DExamplesTests.cs) — Implementação dos testes dos exemplos | Geometry/DrawPoint2DExamplesTests.cs |
+
+## Milestone M5 — DrawPoint2D example conformance test specification
+
+**Work scope:** Especificar individualmente os testes de conformidade dos sete exemplos da secção 6 de [DrawPoint2D.md](../../src/DrawKit.Core/Geometry/Docs/DrawPoint2D.md), no âmbito do critério P2D-017.
+
+**Acceptance criteria:** Matriz EX-P2D-6.1–6.7, resultados esperados, isolamento, limitações e critérios de aceitação documentados antes de qualquer código novo.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DExamplesTests.md](Geometry/Docs/DrawPoint2DExamplesTests.md) — Especificação dos testes dos exemplos de DrawPoint2D | Geometry/Docs/DrawPoint2DExamplesTests.md |
+
 ## Milestone M4 — Static review and local validation preparation
 
 **Work scope:** Rever o projeto e os testes implementados e preparar a execução local e a análise dos relatórios da solução.
