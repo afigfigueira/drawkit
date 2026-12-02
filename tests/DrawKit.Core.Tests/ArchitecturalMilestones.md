@@ -26,11 +26,11 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Ficheiro de testes criado, casos identificáveis e verificados por inspeção com os resultados esperados. Não implica execução.
 
-**Milestone Status:** Not Started
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-02 | | | [DrawPoint2DTests.cs](Geometry/DrawPoint2DTests.cs) — Implementação de DrawPoint2DTests | Geometry/DrawPoint2DTests.cs |
+| C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.cs](Geometry/DrawPoint2DTests.cs) — Implementação de DrawPoint2DTests | Geometry/DrawPoint2DTests.cs |
 
 ## Milestone M2 — Test documentation
 

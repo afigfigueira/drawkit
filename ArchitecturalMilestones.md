@@ -42,7 +42,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
 | O | 2026-12-01 | | | [RunValidation.ps1](Scripts/RunValidation.ps1) — Script e documentação da execução local | Scripts/RunValidation.ps1 |
-| O | 2026-12-01 | | | [DrawPoint2DTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs) — Testes automatizados de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs |
+| C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs) — Testes automatizados de DrawPoint2D | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DTests.cs |
 | C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [DrawPoint2DTests.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md) — Especificação individual de DrawPoint2DTests | tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DTests.md |
 | C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [README.md](tests/DrawKit.Core.Tests/Geometry/Docs/README.md) — Documentação de Geometry para testes | tests/DrawKit.Core.Tests/Geometry/Docs/README.md |
 | C | 2026-12-01 | 2026-12-02 | 2026-12-02 | [Tests.csproj](tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj) — Criação do projeto e registos próprios | tests/DrawKit.Core.Tests/DrawKit.Core.Tests.csproj |
