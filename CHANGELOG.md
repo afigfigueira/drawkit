@@ -26,6 +26,9 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 43 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado após revisão estática P2D-017 na Entrega `16-DrawKit-07.zip`; validação individual dos exemplos ainda pendente. |
+| 42 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega `16-DrawKit-07.zip`, revisão de evidências globais sem alterar projeto de produção ou testes. |
+| 41 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Created | [Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md](Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Documentada avaliação estática dos sete exemplos e concluída essa tarefa no M6; verificação compilável P2D-017 permanece em S. Nenhum teste executado nesta entrega. |
 | 40 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado da solução após a receção da primeira evidência local e a inclusão do launcher CMD; P2D-017 continua pendente. Entrega `15-DrawKit-06.zip`. |
 | 39 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a entrega cumulativa `15-DrawKit-06.zip` com sequência local DrawKit 06. |
 | 38 | 2026-12-02 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md) | Minor | Descrito o comando BAT parametrizável e a primeira validação local documentada, preservando as reservas sobre P2D-017. |
