@@ -4,17 +4,17 @@
 
 Definir um processo reprodutível no qual a documentação, o código, os testes automatizados, os scripts e a interpretação das evidências são preparados no desenvolvimento da DrawKit, enquanto a compilação e a execução dos testes são realizadas no computador do utilizador (Visual Studio 2026 / .NET 10).
 
-**Situação desta entrega:** documento de planeamento. **Não foram criados** o projeto de testes, os testes automatizados, o script de execução ou relatórios de validação. Não houve compilação nem execução de testes.
+**Estado após a Entrega 14:** o projeto de testes, a documentação, os testes automatizados e o script PowerShell estão criados. A compilação e a execução local continuam pendentes; não existem ainda relatórios reais de validação.
 
 ## 2. Origem, entregas e responsabilidades
 
 - Ponto de partida oficial: `07-DrawKit.Core-04.zip`. A antiga Entrega 08 (`08-DrawKit.Core-05.zip`) não integra a sequência oficial.
-- Entrega atual: `08-DrawKit-04.zip`, de âmbito global `DrawKit`; próxima entrega prevista: `09-DrawKit.Core.Tests-01.zip`, destinada à criação do projeto de testes.
+- Entrega atual: `14-DrawKit-05.zip`, de âmbito global `DrawKit`; `09` a `13` criaram e documentaram o projeto e os testes; esta entrega acrescenta o script de execução.
 - Cada entrega é uma fotografia cumulativa da solução, e mantém a sequência global e a sequência local do âmbito.
 - O assistente define os contratos, prepara o projeto de testes, a sua documentação, os testes unitários, os scripts e as correções.
 - O computador local compila e executa, produzindo resultados rastreáveis. O utilizador fornece o ZIP da solução com os relatórios. O assistente analisa-os antes de registar validações.
 
-## 3. Sequência de implementação planeada
+## 3. Histórico da infraestrutura de testes
 
 | Entrega prevista | Âmbito | Objetivo | Evidência de aceitação prevista |
 |---|---|---|---|
@@ -22,11 +22,12 @@ Definir um processo reprodutível no qual a documentação, o código, os testes
 | `10-DrawKit.Core.Tests-02.zip` | DrawKit.Core.Tests | Documentar o namespace de testes `Geometry` em `Geometry/Docs/README.md` | Responsabilidades, padrões de organização e convenções descritos |
 | `11-DrawKit.Core.Tests-03.zip` | DrawKit.Core.Tests | Especificar `DrawPoint2DTests.md`, mapeando P2D-001 a P2D-017 | Matriz cenário → teste → resultado esperado, casos limite e pré-condições |
 | `12-DrawKit.Core.Tests-04.zip` | DrawKit.Core.Tests | Implementar `DrawPoint2DTests.cs` | Testes automatizados e documentação XML quando aplicável; nenhuma execução presumida |
-| `13-DrawKit-05.zip` | DrawKit | Criar `Scripts/RunValidation.ps1` e documentar o procedimento de execução | Script de compilação e testes com captura de logs e códigos de saída; revisão estática |
+| `13-DrawKit.Core.Tests-05.zip` | DrawKit.Core.Tests | Rever estaticamente os testes | Relatório de revisão estática; nenhuma execução |
+| `14-DrawKit-05.zip` | DrawKit | Criar `Scripts/RunValidation.ps1` e documentar o procedimento de execução | Script de compilação e testes com captura de logs e códigos de saída; sem execução local |
 
-Estas designações são **previsões**, não entregas realizadas. Alterações justificadas poderão acrescentar entregas, mantendo a numeração sequencial.
+As entregas indicadas foram preparadas documentalmente e o seu conteúdo não constitui evidência de compilação ou execução local.
 
-## 4. Estrutura prevista (não criada nesta entrega)
+## 4. Estrutura e relatórios previstos para execução local
 
 ```text
 DrawKit/
@@ -41,16 +42,20 @@ DrawKit/
 │   ├── CHANGELOG.md
 │   └── ArchitecturalMilestones.md
 ├── Scripts/RunValidation.ps1
-└── TestReports/                 # Saída local, não versionada por defeito
-    ├── Build.log
-    ├── Build.binlog
-    ├── Tests.trx
-    └── ValidationSummary.md
+└── TestReports/                 # Criada localmente na primeira execução
+    └── YYYYMMDDTHHMMSSfffZ-XXXXXXXX/
+        ├── Build.log
+        ├── Build.binlog
+        ├── Build.console.log
+        ├── Tests.trx
+        ├── Tests.console.log
+        ├── DotnetInfo.txt
+        └── ValidationSummary.md
 ```
 
 ## 5. Estratégia prevista para relatórios
 
-O script `Scripts/RunValidation.ps1` deverá:
+O script `Scripts/RunValidation.ps1` foi criado para:
 
 1. Ser executado a partir de qualquer diretório, resolvendo a raiz da solução relativamente à sua própria localização.
 2. Registar data/hora, versão do SDK (`dotnet --info`), parâmetros usados e identificador da entrega validada.
@@ -61,7 +66,23 @@ O script `Scripts/RunValidation.ps1` deverá:
 7. Produzir **`ValidationSummary.md`** com comandos, códigos de saída, totais de testes quando apuráveis e referências aos relatórios.
 8. Devolver código de saída não-zero em caso de falha na compilação, nos testes ou na recolha essencial de resultados.
 
-O script deve evitar declarar sucesso na ausência de relatórios verificáveis; o conteúdo detalhado e os comandos definitivos serão especificados e implementados na entrega própria.
+O script só devolve código de saída zero se o build e o comando de testes devolverem zero e se existir um TRX legível com pelo menos um teste aprovado e nenhum teste falhado. Isso **não representa aprovação arquitetural nem validação independente dos resultados**.
+
+## 5.1. Instruções para Visual Studio 2026 / PowerShell
+
+Executar na raiz da solução (ou de outro diretório, usando o caminho completo para o script):
+
+```powershell
+.\Scripts\RunValidation.ps1 -Configuration Debug -DeliveryId "14-DrawKit-05.zip"
+```
+
+Requisitos: .NET SDK 10, acesso às dependências NuGet do projeto de testes e PowerShell 5.1 ou mais recente. O script resolve a raiz da solução a partir da pasta onde reside, cria `TestReports/<identificador-único>/` sem apagar relatórios anteriores e guarda as evidências nessa pasta. O parâmetro `-ReportsDirectory` permite escolher outra raiz de relatórios; `-Configuration` aceita `Debug` ou `Release`. O identificador passado por `-DeliveryId` é informação fornecida pelo operador, **não é uma garantia de correspondência entre o ZIP e o código executado**.
+
+Se a política de execução impedir o script, ajustar a política apenas no processo PowerShell utilizado, conforme as regras de segurança do computador. Não é necessário alterar permanentemente a política da máquina.
+
+Depois da execução, verificar `ValidationSummary.md`, `Build.console.log` e `Tests.console.log`, além dos relatórios MSBuild/TRX. O resumo identifica os contadores `total`, `passed` e `failed` do TRX quando disponíveis, mas não substitui a sua análise. Um erro de compilação bloqueia deliberadamente os testes.
+
+Os resultados ainda não foram obtidos neste ambiente; a primeira execução deverá ser realizada no computador local.
 
 ## 6. Recolha e análise de evidências
 

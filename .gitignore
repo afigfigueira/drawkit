@@ -323,3 +323,9 @@ BenchmarkDotNet.Artifacts/
 # Gerados por ferramentas de documentação
 docs/_site/
 _site/
+
+# ----------------------------------------------------------------------
+# Ficheiros gerados por Scripts/RunValidation.ps1 que sobrevivem a 
+# filtros previos
+# ----------------------------------------------------------------------
+DotnetInfo.txt

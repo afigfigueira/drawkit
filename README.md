@@ -8,7 +8,7 @@ O futuro núcleo será independente da tecnologia de apresentação. Foi criado 
 
 ## Estado atual
 
-A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo compilação e testes pendentes. A Entrega 08 formalizou o planeamento dos testes e da validação local. A Entrega 09 criou e integrou `DrawKit.Core.Tests`. A Entrega 10 documentou a arquitetura do namespace de testes `Geometry`, sem implementar ou executar testes. A Entrega 11 documentou os 17 cenários de `DrawPoint2D`. A Entrega 12 implementou os testes unitários P2D-001 a P2D-015, sem os compilar ou executar. A Entrega 13 documentou a revisão estática dos testes e os requisitos da validação local, também sem compilação nem execução. P2D-016 e P2D-017 continuam a exigir evidências de compilação e integração.
+A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo compilação e testes pendentes. A Entrega 08 formalizou o planeamento dos testes e da validação local. A Entrega 09 criou e integrou `DrawKit.Core.Tests`. A Entrega 10 documentou a arquitetura do namespace de testes `Geometry`, sem implementar ou executar testes. A Entrega 11 documentou os 17 cenários de `DrawPoint2D`. A Entrega 12 implementou os testes unitários P2D-001 a P2D-015, sem os compilar ou executar. A Entrega 13 documentou a revisão estática dos testes e os requisitos da validação local, também sem compilação nem execução. A Entrega 14 criou o script PowerShell e as instruções para recolha dos relatórios locais; ainda não houve compilação nem execução de testes. P2D-016 e P2D-017 continuam a exigir evidências de compilação e integração.
 
 ## Documentação e gestão
 
@@ -46,4 +46,6 @@ A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo c
 
 `13-DrawKit.Core.Tests-05.zip`: revisão estática dos testes e preparação documental da validação local.
 
-A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A próxima entrega prevista é `14-DrawKit-05.zip`, dedicada ao script global de validação e respetiva documentação.
+`14-DrawKit-05.zip`: criação de `Scripts/RunValidation.ps1`, atualização do procedimento e fecho do planeamento/implementação global M5.
+
+A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A próxima etapa é a execução local no computador do utilizador, seguindo `Docs/ValidationWorkflow.md`, e a análise posterior das evidências de compilação e testes. Nenhuma validação funcional foi ainda declarada.
