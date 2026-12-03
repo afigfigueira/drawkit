@@ -28,6 +28,7 @@ A conclusão do trabalho não implica aprovação arquitetural, compilação nem
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
+| C | 2026-12-03 | 2026-12-03 | 2026-12-03 | [DrawPoint2DExamplesTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DExamplesTests.cs) — Implementação dos testes de conformidade EX-P2D-6.1–6.7 (ainda não executados) | tests/DrawKit.Core.Tests/Geometry/DrawPoint2DExamplesTests.cs |
 | C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [DrawPoint2DExamplesTests.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.md) — Especificação de testes de conformidade dos exemplos (P2D-017) | tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.md |
 | S | 2026-12-02 | 2026-12-02 | | [2026-12-02-P2D-017-ExamplesReview.md](Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md) — Verificação executável de P2D-017 e conclusão dos critérios de validação | Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md |
 | C | 2026-12-02 | 2026-12-02 | 2026-12-02 | [2026-12-02-P2D-017-ExamplesReview.md](Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md) — Revisão estática dos exemplos 6.1–6.7 e identificação de evidências em falta | Docs/ValidationEvidence/2026-12-02-P2D-017-ExamplesReview.md |

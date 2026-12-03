@@ -14,12 +14,12 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Testes rastreáveis à documentação de produção, sem dependência gráfica e sem efeitos globais não restaurados; não implica execução local.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
 | O | 2026-12-02 | | | [DrawPoint2DExamplesTests.Review.md](Geometry/Docs/DrawPoint2DExamplesTests.Review.md) — Revisão estática dos testes dos exemplos | Geometry/Docs/DrawPoint2DExamplesTests.Review.md |
-| O | 2026-12-02 | | | [DrawPoint2DExamplesTests.cs](Geometry/DrawPoint2DExamplesTests.cs) — Implementação dos testes dos exemplos | Geometry/DrawPoint2DExamplesTests.cs |
+| C | 2026-12-02 | 2026-12-03 | 2026-12-03 | [DrawPoint2DExamplesTests.cs](Geometry/DrawPoint2DExamplesTests.cs) — Implementação dos testes dos exemplos | Geometry/DrawPoint2DExamplesTests.cs |
 
 ## Milestone M5 — DrawPoint2D example conformance test specification
 

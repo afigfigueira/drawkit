@@ -55,3 +55,5 @@ A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execu
 `16-DrawKit-07.zip`: revisão estática de conformidade dos exemplos de DrawPoint2D; validação funcional P2D-017 pendente.
 
 `17-DrawKit.Core.Tests-06.zip`: especificação dos testes de conformidade dos exemplos de DrawPoint2D (P2D-017); implementação e execução pendentes.
+
+`18-DrawKit.Core.Tests-07.zip`: implementação dos sete testes xUnit de conformidade dos exemplos de `DrawPoint2D`, com revisão estática e execução local ainda pendentes.
