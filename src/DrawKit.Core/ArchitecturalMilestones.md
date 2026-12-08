@@ -2,6 +2,30 @@
 
 Registo de planeamento e execução do projeto. Milestones e registos de trabalho apresentados em **ordem inversa**. Datas em YYYY-MM-DD. Os estados `O`, `S`, `C` significam Open, Started e Completed; a conclusão de um registo não implica compilação, aprovação arquitetural ou validação funcional.
 
+## Milestone M5 — DrawVector2D implementation and technical validation
+
+**Work scope:** Implementar `Geometry/DrawVector2D.cs` após a especificação, preparar os testes automatizados e analisar as evidências de compilação e execução local, em entregas separadas.
+
+**Acceptance criteria:** Código e documentação XML conformes ao contrato final; testes V2D-001 a V2D-017 especificados, implementados e executados nos respetivos âmbitos; registos e evidências verificáveis. Nenhuma implementação ou validação é antecipada pela criação deste milestone.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-08 | | | [DrawVector2D.cs](Geometry/DrawVector2D.cs) — implementação e validação técnica pendentes | Geometry/DrawVector2D.cs |
+
+## Milestone M4 — DrawVector2D object specification
+
+**Work scope:** Documentar individualmente o conceito vetorial 2D, API, invariantes, política numérica, exceções, exemplos, limitações e cenários de teste, antes de implementar código.
+
+**Acceptance criteria:** Documento `Geometry/Docs/DrawVector2D.md` criado com os requisitos técnicos, cenários e decisões abertas, e registos locais atualizados. A criação documental não é aprovação arquitetural nem validação de software.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-08 | 2026-12-08 | 2026-12-08 | [DrawVector2D.md](Geometry/Docs/DrawVector2D.md) — especificação individual criada | Geometry/Docs/DrawVector2D.md |
+
 ## Milestone M3 — DrawPoint2D implementation and validation
 
 **Work scope:** Implementar `Geometry/DrawPoint2D.cs` segundo a especificação individual, documentar a API pública em XML e validar compilação e cenários de teste.
