@@ -78,24 +78,24 @@ Nesta primeira versão, **não são propostos** operadores aritméticos `+`, `-`
 
 ### 4.2. Comprimentos
 
-- `Length()` devolve `sqrt(X² + Y²)` **não negativo**, utilizando cálculo escalado (`Math.Hypot` se suportado e adequado no ambiente alvo, ou algoritmo equivalente) para evitar overflow evitável durante o quadrado das componentes. Mesmo para componentes finitas, a norma pode ser `+Infinity` se não couber num `double`. O vetor zero devolve `0`.
+- `Length()` devolve $\sqrt{X^{2} + Y^{2}}$ **não negativo**, utilizando cálculo escalado (`Math.Hypot` se suportado e adequado no ambiente alvo, ou algoritmo equivalente) para evitar overflow evitável durante o quadrado das componentes. Mesmo para componentes finitas, a norma pode ser `+Infinity` se não couber num `double`. O vetor zero devolve `0`.
 - `LengthSquared()` devolve `X*X + Y*Y`, permitindo `+Infinity` quando o quadrado exceder a gama representável, sem lançar exceção. Não promete evitar underflow de números muito pequenos.
 - Estas duas operações são **consultas escalares**, pelo que a regra de componentes finitas do vetor resultante não se aplica aos seus resultados.
 
 ### 4.3. Produtos
 
-- `Dot(other)` devolve `X*other.X + Y*other.Y` (produto escalar).
-- `Cross(other)` devolve `X*other.Y - Y*other.X` (determinante escalar 2D, positivo para rotação anti-horária no referencial cartesiano usual).
+- `Dot(other)` devolve $X * other.X + Y * other.Y$ (produto escalar).
+- `Cross(other)` devolve $X * other.Y - Y * other.X$ (determinante escalar 2D, positivo para rotação anti-horária no referencial cartesiano usual).
 - Ambos os produtos podem, em casos extremos, devolver resultados não finitos devido a overflow ou cancelamento numérico, incluindo `NaN` se operações intermediárias envolverem infinitos opostos. **Não garantem aritmética robusta para extremos** nesta versão. Os testes deverão cobrir explicitamente essa limitação.
 
 ### 4.4. Operações que devolvem vetores
 
 | Membro | Resultado | Erros |
 |---|---|---|
-| `Add(other)` | `(X + other.X, Y + other.Y)` | `OverflowException` quando qualquer componente resultante não for finita |
-| `Subtract(other)` | `(X - other.X, Y - other.Y)` | `OverflowException` quando qualquer componente resultante não for finita |
-| `Negate()` | `(-X, -Y)` | Nenhum para componentes finitas |
-| `Scale(double factor)` | `(X * factor, Y * factor)` | `ArgumentOutOfRangeException` se o fator não for finito; `OverflowException` se o produto produzir componente não finita |
+| `Add(other)` | $(X + other.X, Y + other.Y)$ | `OverflowException` quando qualquer componente resultante não for finita |
+| `Subtract(other)` | $(X - other.X, Y - other.Y)$ | `OverflowException` quando qualquer componente resultante não for finita |
+| `Negate()` | $(-X, -Y)$ | Nenhum para componentes finitas |
+| `Scale(double factor)` | $(X * factor, Y * factor)$ | `ArgumentOutOfRangeException` se o fator não for finito; `OverflowException` se o produto produzir componente não finita |
 
 A escala por zero resulta sempre no vetor zero. A multiplicação pode perder precisão ou produzir subfluxo para zero, como é normal com `double`.
 
@@ -103,13 +103,13 @@ A escala por zero resulta sempre no vetor zero. A multiplicação pode perder pr
 
 - `Equals(DrawVector2D)`, `Equals(object?)`, `==`, `!=` utilizam igualdade **exata** componente a componente.
 - `GetHashCode()` é coerente com a igualdade, não é um identificador persistente e não promete estabilidade entre processos.
-- `AlmostEquals(other, absoluteTolerance)` devolve `true` quando `abs(X-other.X)` e `abs(Y-other.Y)` são cada uma menores ou iguais à tolerância. A tolerância é **absoluta, finita e não negativa**; caso contrário, `ArgumentOutOfRangeException`.
+- `AlmostEquals(other, absoluteTolerance)` devolve `true` quando $\lvert X - other.X \rvert$ e $\lvert Y - other.Y \rvert$ são cada uma menores ou iguais à tolerância. A tolerância é **absoluta, finita e não negativa**; caso contrário, `ArgumentOutOfRangeException`.
 - Diferenças entre componentes finitas podem sofrer overflow para `Infinity`, produzindo naturalmente `false` para uma tolerância finita.
 
 ### 4.6. Desconstrução e apresentação
 
 - `Deconstruct(out double x, out double y)` devolve as componentes sem alterar o vetor.
-- `ToString()` devolve `"(X, Y)"` em cultura invariável e formato `G17`, reproduzindo a convenção de `DrawPoint2D`. Não se promete serialização JSON, CSV ou contrato de interoperabilidade.
+- `ToString()` devolve "$(X, Y)$" em cultura invariável e formato `G17`, reproduzindo a convenção de `DrawPoint2D`. Não se promete serialização JSON, CSV ou contrato de interoperabilidade.
 
 ## 5. Relação com DrawPoint2D
 

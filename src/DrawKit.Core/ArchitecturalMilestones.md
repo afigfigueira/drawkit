@@ -8,11 +8,11 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Acceptance criteria:** Código e documentação XML conformes ao contrato final; testes V2D-001 a V2D-017 especificados, implementados e executados nos respetivos âmbitos; registos e evidências verificáveis. Nenhuma implementação ou validação é antecipada pela criação deste milestone.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-08 | | | [DrawVector2D.cs](Geometry/DrawVector2D.cs) — implementação e validação técnica pendentes | Geometry/DrawVector2D.cs |
+| S | 2026-12-08 | 2026-12-08 | | [DrawVector2D.cs](Geometry/DrawVector2D.cs) — implementação e validação técnica pendentes | Geometry/DrawVector2D.cs |
 
 ## Milestone M4 — DrawVector2D object specification
 
