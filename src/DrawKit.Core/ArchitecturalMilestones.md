@@ -8,11 +8,11 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Acceptance criteria:** Contrato analisado, código implementado e compilado em `net10.0` sem dependências de interface gráfica; testes P2D-001 a P2D-017 executados e registados. A mera criação do código não conclui este milestone.
 
-**Milestone Status:** Not Started
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| S | 2026-12-01 | 2026-12-01 | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — implementação e validação | Geometry/DrawPoint2D.cs |
+| C | 2026-12-01 | 2026-12-01 | 2026-12-08 | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — implementação, compilação e testes validados; evidência na Entrega 19 e registo global na Entrega 20 | Geometry/DrawPoint2D.cs |
 
 ## Milestone M2 — DrawPoint2D object specification
 

@@ -4,11 +4,11 @@
 |---|---|
 | Solução / projeto | `DrawKit` / `DrawKit.Core` |
 | Namespace | `DrawKit.Core.Geometry` |
-| Tipo proposto | `public readonly struct DrawPoint2D : IEquatable<DrawPoint2D>` |
+| Tipo implementado | `public readonly struct DrawPoint2D : IEquatable<DrawPoint2D>` |
 | Ficheiro de documentação | `src/DrawKit.Core/Geometry/Docs/DrawPoint2D.md` |
-| Ficheiro de implementação previsto | `src/DrawKit.Core/Geometry/DrawPoint2D.cs` |
-| Estado | **Especificação criada — contrato proposto, por aprovar; não implementado** |
-| Entrega | `06-DrawKit.Core-03.zip` — 2026-12-01 |
+| Ficheiro de implementação | `src/DrawKit.Core/Geometry/DrawPoint2D.cs` |
+| Estado | **Implementado e validado no âmbito dos critérios técnicos de M3; aprovação arquitetural formal não registada** |
+| Entregas relevantes | Especificação: `06-DrawKit.Core-03.zip`; implementação: `07-DrawKit.Core-04.zip`; formalização da validação local: `21-DrawKit.Core-05.zip` — 2026-12-08 |
 | Referências | [`Geometry/Docs/README.md`](README.md); [`Docs/CodingConventions.md`](../../../../Docs/CodingConventions.md) |
 
 > **Âmbito desta entrega:** define o comportamento e a API pretendidos. Os exemplos seguintes são **propostas de utilização**, não representam código já implementado nem testado.
@@ -252,7 +252,9 @@ double radius = 0.25;
 | P2D-016 | Projeto `DrawKit.Core` | Compila em `net10.0` sem WPF |
 | P2D-017 | Exemplos da especificação | Compilam e comportam-se conforme os comentários após implementação |
 
-**Critério de conclusão:** contratos aprovados, classe implementada, testes P2D-001 a P2D-017 executados com resultados satisfatórios e nenhuma dependência de tecnologia de apresentação.
+**Critério técnico de conclusão de M3:** classe implementada, compilação `net10.0` bem-sucedida, cenários P2D-001 a P2D-017 comprovados no âmbito definido e nenhuma dependência de tecnologia de apresentação. **A aprovação arquitetural formal do contrato é uma decisão independente**, não inferida dos testes.
+
+**Evidência obtida:** o relatório global [`2026-12-08-Delivery19.md`](../../../../Docs/ValidationEvidence/2026-12-08-Delivery19.md) documenta a compilação sem erros ou avisos e 37 testes aprovados (incluindo sete testes dos exemplos). A compilação literal dos blocos Markdown como programas autónomos não foi realizada; o exemplo 6.7 não constitui validação de renderização.
 
 ## 9. Limitações
 
@@ -273,18 +275,18 @@ double radius = 0.25;
 
 Nenhuma destas extensões está incluída no contrato atual.
 
-## 11. Decisões e questões para aprovação
+## 11. Decisões implementadas e aprovação arquitetural
 
-| Tema | Decisão proposta | Estado |
+| Tema | Decisão técnica | Estado |
 |---|---|---|
-| Tipo | `readonly struct` | A aprovar |
-| Valores | `double` finitos | A aprovar |
-| Igualdade | Exata por coordenadas | A aprovar |
-| Comparação aproximada | Tolerância absoluta por coordenada | A aprovar |
-| Distância | Algoritmo estável, `+Infinity` se irrepresentável | A aprovar |
-| Distância quadrática | Disponível, overflow documentado | A aprovar |
-| Translação | Componentes `double` e novo ponto | A aprovar |
-| Texto | `ToString()` invariável com `G17` | A aprovar |
+| Tipo | `readonly struct` | Implementada e validada tecnicamente; aprovação formal pendente |
+| Valores | `double` finitos | Implementada e validada tecnicamente; aprovação formal pendente |
+| Igualdade | Exata por coordenadas | Implementada e validada tecnicamente; aprovação formal pendente |
+| Comparação aproximada | Tolerância absoluta por coordenada | Implementada e validada tecnicamente; aprovação formal pendente |
+| Distância | Algoritmo estável, `+Infinity` se irrepresentável | Implementada e validada tecnicamente; aprovação formal pendente |
+| Distância quadrática | Disponível, overflow documentado | Implementada e validada tecnicamente; aprovação formal pendente |
+| Translação | Componentes `double` e novo ponto | Implementada e validada tecnicamente; aprovação formal pendente |
+| Texto | `ToString()` invariável com `G17` | Implementada e validada tecnicamente; aprovação formal pendente |
 | Dependência de WPF | Proibida | Já definido no namespace |
 | Estilo C# | Tipos explícitos, `new(...)` preferido | Convenção aprovada |
 
@@ -292,6 +294,6 @@ Nenhuma destas extensões está incluída no contrato atual.
 
 1. **M1:** `Geometry/Docs/README.md` — criado na entrega `05-DrawKit.Core-02.zip`; a aprovação arquitetural permanece independente.
 2. **M2:** `Geometry/Docs/DrawPoint2D.md` — criado na entrega `06-DrawKit.Core-03.zip`; contrato proposto, ainda por aprovar.
-3. **M3:** `Geometry/DrawPoint2D.cs` — planeado, ainda não criado nem validado.
+3. **M3:** `Geometry/DrawPoint2D.cs` — implementado na entrega `07-DrawKit.Core-04.zip`; compilação e testes locais concluídos e registados nas Entregas 14 e 19; conclusão documental formalizada na Entrega `21-DrawKit.Core-05.zip`.
 
-**Pausa obrigatória:** não implementar `DrawPoint2D.cs` antes da revisão da presente especificação. O próximo `CONTINUE`, se não houver pedidos de alteração, inicia a implementação do objeto segundo este contrato proposto; eventuais decisões de API deverão ser esclarecidas antes ou durante essa etapa e refletidas documentalmente.
+**Nota de validação:** P2D-001 a P2D-016 foram cobertos por testes e compilação; P2D-017 foi verificado mediante sete testes xUnit que reproduzem o comportamento dos exemplos. Não houve compilação literal dos blocos Markdown nem validação gráfica de renderização. Não foi registada uma aprovação arquitetural formal autónoma.
