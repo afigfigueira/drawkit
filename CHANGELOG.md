@@ -26,6 +26,9 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 52 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado após revisão estática dos sete testes de exemplos; P2D-017 permanece por validar. |
+| 51 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 19 na sequência global e local de `DrawKit.Core.Tests`; entrega cumulativa, sem execução local. |
+| 50 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Reviewed | [tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.Review.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.Review.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Registada revisão estática dos testes EX-P2D-6.1–6.7; M6 global permanece In Progress devido à ausência de resultados locais dos sete testes. Entrega `19-DrawKit.Core.Tests-08.zip`. |
 | 49 | 2026-12-03 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado após a implementação dos sete testes dos exemplos; sem novos resultados de execução. |
 | 48 | 2026-12-03 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 18 no catálogo cumulativo, mantendo a sequência local de DrawKit.Core.Tests. |
 | 47 | 2026-12-03 | Arnaldo Figueira; GPT-6.2 Sol | Created | [tests/DrawKit.Core.Tests/Geometry/DrawPoint2DExamplesTests.cs](tests/DrawKit.Core.Tests/Geometry/DrawPoint2DExamplesTests.cs); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Implementados sete testes xUnit correspondentes aos exemplos 6.1–6.7; registado progresso de M6 global sem atribuir validação a P2D-017. Entrega `18-DrawKit.Core.Tests-07.zip`. |
