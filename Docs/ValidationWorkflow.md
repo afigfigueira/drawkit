@@ -124,3 +124,9 @@ O `RunValidation.bat` localiza o script PowerShell por `%~dp0` (pasta do própri
 ## 10. Primeira evidência recebida
 
 O ZIP `14-DrawKit-05-RunValidation-Out.zip` contém relatórios reais da execução da Entrega 14. A compilação terminou com 0 erros e 0 avisos, o TRX inclui 30 testes executados e aprovados, e ambos os processos terminaram com código `0`. A avaliação completa está em [2026-12-02-Delivery14.md](ValidationEvidence/2026-12-02-Delivery14.md). A validação de exemplos P2D-017 e o fecho de M6 continuam sujeitos à comprovação dos critérios correspondentes.
+
+## 11. Segunda evidência e conclusão da validação global
+
+A execução local da Entrega 19 foi recebida e analisada: .NET SDK 10.0.402, compilação Debug com zero erros e avisos, e 37 testes aprovados de 37 executados, incluindo os sete `DrawPoint2DExamplesTests` (P2D-017). O resultado global do script foi `0`. O milestone global M6 está concluído com base nas evidências descritas em [2026-12-08-Delivery19.md](ValidationEvidence/2026-12-08-Delivery19.md).
+
+Os testes de exemplos verificam operações reproduzidas, não compilam diretamente os excertos Markdown como programas autónomos; o exemplo conceptual de desenho não verifica renderização. A conclusão do milestone próprio de `DrawKit.Core` exige uma entrega subsequente desse âmbito.

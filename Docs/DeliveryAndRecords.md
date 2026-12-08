@@ -77,3 +77,5 @@ A Entrega 07 (`07-DrawKit.Core-04.zip`) é a última entrega válida antes da in
 A compilação e os testes serão executados no computador do utilizador. Os ficheiros `Build.log`, `Build.binlog`, `Tests.trx` e `ValidationSummary.md` constituem evidências a interpretar após a execução; não se regista `Validated` nem se concluem milestones de validação sem evidências.
 
 **Entrega 15:** registo de evidência da primeira execução local da Entrega 14, atualização do fluxo de validação e criação de `Scripts/RunValidation.bat` para invocação no CMD com `DeliveryId` parametrizável e preservação do código de saída. A associação aos relatórios originais faz-se pelo documento `Docs/ValidationEvidence/2026-12-02-Delivery14.md`.
+
+**Entrega 20 (`20-DrawKit-08.zip`):** avaliação documental da execução local da Entrega 19 e conclusão do milestone global M6 com 37/37 testes aprovados, sem alterar o código, os testes ou os registos internos dos projetos. Evidência: `Docs/ValidationEvidence/2026-11-08-Delivery19.md`.

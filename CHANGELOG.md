@@ -26,6 +26,10 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 56 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado da solução após a análise das evidências da Entrega 19; M6 global concluído com 37/37 testes aprovados. |
+| 55 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 20 como snapshot cumulativo do âmbito DrawKit; preservados os projetos e respetivos registos locais. |
+| 54 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md) | Minor | Documentada a segunda execução local, a evidência de P2D-017 e a limitação da verificação de exemplos por testes xUnit. |
+| 53 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Validated | [Docs/ValidationEvidence/2026-12-08-Delivery19.md](Docs/ValidationEvidence/2026-12-08-Delivery19.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criada avaliação documental da compilação e 37 testes aprovados da Entrega 19; M6 global passou de S para C e o milestone ficou Completed. |
 | 52 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado após revisão estática dos sete testes de exemplos; P2D-017 permanece por validar. |
 | 51 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 19 na sequência global e local de `DrawKit.Core.Tests`; entrega cumulativa, sem execução local. |
 | 50 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Reviewed | [tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.Review.md](tests/DrawKit.Core.Tests/Geometry/Docs/DrawPoint2DExamplesTests.Review.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Minor | Registada revisão estática dos testes EX-P2D-6.1–6.7; M6 global permanece In Progress devido à ausência de resultados locais dos sete testes. Entrega `19-DrawKit.Core.Tests-08.zip`. |

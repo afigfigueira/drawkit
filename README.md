@@ -59,3 +59,5 @@ A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execu
 `18-DrawKit.Core.Tests-07.zip`: implementação dos sete testes xUnit de conformidade dos exemplos de `DrawPoint2D`, com revisão estática e execução local ainda pendentes.
 
 `19-DrawKit.Core.Tests-08.zip`: revisão estática documentada dos sete testes de conformidade, com M6 local de revisão concluído; P2D-017 e validação global aguardam execução no computador do utilizador.
+
+`20-DrawKit-08.zip`: registo da segunda execução local, compilação aprovada e 37/37 testes aprovados; milestone global M6 concluído. O encerramento do milestone M3 próprio de `DrawKit.Core` fica reservado para entrega posterior do respetivo âmbito.
