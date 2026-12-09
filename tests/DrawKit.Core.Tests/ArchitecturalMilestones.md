@@ -14,11 +14,11 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** `DrawVector2DExamplesTests.cs` com seis casos rastreáveis; revisão documentada; ausência de pressupostos de compilação e execução local.
 
-**Milestone Status:** In Progress
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-09 | | | [DrawVector2DExamplesTests.Review.md](Geometry/Docs/DrawVector2DExamplesTests.Review.md) — Revisão estática dos testes dos exemplos de DrawVector2D | Geometry/Docs/DrawVector2DExamplesTests.Review.md |
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawVector2DExamplesTests.Review.md](Geometry/Docs/DrawVector2DExamplesTests.Review.md) — Revisão estática dos testes dos exemplos de DrawVector2D | Geometry/Docs/DrawVector2DExamplesTests.Review.md |
 | C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawVector2DExamplesTests.cs](Geometry/DrawVector2DExamplesTests.cs) — Implementação dos testes dos exemplos de DrawVector2D | Geometry/DrawVector2DExamplesTests.cs |
 
 ## Milestone M9 — DrawVector2D example conformance specification
