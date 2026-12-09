@@ -79,3 +79,5 @@ A compilação e os testes serão executados no computador do utilizador. Os fic
 **Entrega 15:** registo de evidência da primeira execução local da Entrega 14, atualização do fluxo de validação e criação de `Scripts/RunValidation.bat` para invocação no CMD com `DeliveryId` parametrizável e preservação do código de saída. A associação aos relatórios originais faz-se pelo documento `Docs/ValidationEvidence/2026-12-02-Delivery14.md`.
 
 **Entrega 20 (`20-DrawKit-08.zip`):** avaliação documental da execução local da Entrega 19 e conclusão do milestone global M6 com 37/37 testes aprovados, sem alterar o código, os testes ou os registos internos dos projetos. Evidência: `Docs/ValidationEvidence/2026-11-08-Delivery19.md`.
+
+**Entrega 30 (`30-DrawKit-09.zip`):** registo documental da execução local da Entrega 29 (.NET SDK 10.0.403; compilação sem erros/avisos; 70/70 testes aprovados, incluindo seis testes dos exemplos de `DrawVector2D`); criação e conclusão do milestone global M7. Preservados integralmente os ficheiros dos projetos e os scripts. Evidência: `Docs/ValidationEvidence/2026-12-09-Delivery29.md`.

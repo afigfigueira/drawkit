@@ -130,3 +130,9 @@ O ZIP `14-DrawKit-05-RunValidation-Out.zip` contém relatórios reais da execuç
 A execução local da Entrega 19 foi recebida e analisada: .NET SDK 10.0.402, compilação Debug com zero erros e avisos, e 37 testes aprovados de 37 executados, incluindo os sete `DrawPoint2DExamplesTests` (P2D-017). O resultado global do script foi `0`. O milestone global M6 está concluído com base nas evidências descritas em [2026-12-08-Delivery19.md](ValidationEvidence/2026-12-08-Delivery19.md).
 
 Os testes de exemplos verificam operações reproduzidas, não compilam diretamente os excertos Markdown como programas autónomos; o exemplo conceptual de desenho não verifica renderização. A conclusão do milestone próprio de `DrawKit.Core` exige uma entrega subsequente desse âmbito.
+
+## 12. Terceira evidência — DrawVector2D
+
+A execução local da Entrega 29 foi analisada: SDK .NET 10.0.403, compilação Debug com zero erros e avisos, 70/70 testes aprovados, incluindo os seis `DrawVector2DExamplesTests`, e código de saída global `0`. Evidência em [2026-12-09-Delivery29.md](ValidationEvidence/2026-12-09-Delivery29.md).
+
+Esta evidência permite concluir o milestone global M7 da análise de resultados de `DrawVector2D`. Os testes de exemplos reproduzem as operações documentadas, **sem compilação literal dos blocos Markdown**. A atualização do milestone local M5 de `DrawKit.Core` será efetuada numa entrega própria desse projeto.

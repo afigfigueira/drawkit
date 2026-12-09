@@ -18,6 +18,18 @@ Este registo acompanha o trabalho planeado e realizado na solução DrawKit. Os 
 
 A conclusão do trabalho não implica aprovação arquitetural, compilação nem validação de código.
 
+## Milestone M7 — Local validation evidence for DrawVector2D
+
+**Work scope:** Receber e analisar os relatórios da execução da Entrega 29, verificar a compilação, o conjunto de testes de `DrawVector2D` e os seis exemplos V2D-017, sem alterar os registos locais de `DrawKit.Core`.
+
+**Acceptance criteria:** Evidência local efetivamente recebida; compilação com resultado verificável; resultados xUnit identificados; limitações de verificação dos exemplos documentadas; identidade de ficheiros críticos verificada.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [2026-12-09-Delivery29.md](Docs/ValidationEvidence/2026-12-09-Delivery29.md) — Receção e avaliação da compilação e de 70 testes aprovados da Entrega 29 | Docs/ValidationEvidence/2026-12-09-Delivery29.md |
+
 ## Milestone M6 — Local compilation, automated tests and evidence assessment
 
 **Work scope:** Executar a compilação e os testes no computador local, recolher evidências, analisar resultados e corrigir eventuais falhas.

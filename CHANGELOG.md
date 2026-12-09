@@ -26,6 +26,10 @@ Major, Minor, Editorial, Repository, Correction.
 
 | # | Date | Author | Type | Document | Impact | Description |
 |---|---|---|---|---|---|---|
+| 60 | 2026-12-09 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Acrescentado o estado da validação da Entrega 29 e a referência à Entrega 30, mantendo o histórico anterior. |
+| 59 | 2026-12-09 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 30 como snapshot cumulativo do âmbito DrawKit, sem alterações aos projetos. |
+| 58 | 2026-12-09 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md) | Minor | Documentada a terceira execução local com 70/70 testes aprovados e limitações dos testes de exemplos V2D-017. |
+| 57 | 2026-12-09 | Arnaldo Figueira; GPT-6.2 Sol | Validated | [Docs/ValidationEvidence/2026-12-09-Delivery29.md](Docs/ValidationEvidence/2026-12-09-Delivery29.md); [ArchitecturalMilestones.md](ArchitecturalMilestones.md) | Major | Criada a avaliação das evidências locais da Entrega 29; criado e concluído M7 global, sem encerrar o milestone M5 de DrawKit.Core. |
 | 56 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [README.md](README.md) | Editorial | Atualizado o estado da solução após a análise das evidências da Entrega 19; M6 global concluído com 37/37 testes aprovados. |
 | 55 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/DeliveryAndRecords.md](Docs/DeliveryAndRecords.md) | Repository | Registada a Entrega 20 como snapshot cumulativo do âmbito DrawKit; preservados os projetos e respetivos registos locais. |
 | 54 | 2026-12-08 | Arnaldo Figueira; GPT-6.2 Sol | Updated | [Docs/ValidationWorkflow.md](Docs/ValidationWorkflow.md) | Minor | Documentada a segunda execução local, a evidência de P2D-017 e a limitação da verificação de exemplos por testes xUnit. |

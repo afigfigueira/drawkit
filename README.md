@@ -61,3 +61,9 @@ A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execu
 `19-DrawKit.Core.Tests-08.zip`: revisão estática documentada dos sete testes de conformidade, com M6 local de revisão concluído; P2D-017 e validação global aguardam execução no computador do utilizador.
 
 `20-DrawKit-08.zip`: registo da segunda execução local, compilação aprovada e 37/37 testes aprovados; milestone global M6 concluído. O encerramento do milestone M3 próprio de `DrawKit.Core` fica reservado para entrega posterior do respetivo âmbito.
+
+## Estado atualizado — Entrega 30
+
+A Entrega 29 foi compilada e testada no computador local com .NET SDK 10.0.403: 0 erros, 0 avisos e **70/70 testes aprovados**, incluindo seis testes de conformidade dos exemplos de `DrawVector2D`. A Entrega 30 regista formalmente esta evidência em `Docs/ValidationEvidence/2026-12-09-Delivery29.md` e conclui M7 global. Os testes reproduzem os exemplos, mas não compilam literalmente os blocos Markdown. A conclusão de M5 do projeto `DrawKit.Core` fica reservada para a próxima entrega desse âmbito.
+
+`30-DrawKit-09.zip`: registo da terceira validação local e conclusão de M7 global; código, testes e scripts inalterados.
