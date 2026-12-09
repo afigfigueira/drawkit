@@ -14,11 +14,11 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Testes xUnit rastreáveis, coerentes com a sobrecarga `Translate(DrawVector2D)`; revisão documentada; nenhuma validação local presumida.
 
-**Milestone Status:** In Progress
+**Milestone Status:** Completed
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-09 | | | [DrawPoint2DVectorIntegrationTests.Review.md](Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md) — Revisão estática dos testes PVI | Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md |
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawPoint2DVectorIntegrationTests.Review.md](Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md) — Revisão estática dos testes PVI | Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md |
 | C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawPoint2DVectorIntegrationTests.cs](Geometry/DrawPoint2DVectorIntegrationTests.cs) — Implementação dos testes PVI | Geometry/DrawPoint2DVectorIntegrationTests.cs |
 
 ## Milestone M11 — DrawPoint2D/DrawVector2D integration test specification
