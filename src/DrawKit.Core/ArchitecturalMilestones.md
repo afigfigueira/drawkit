@@ -8,13 +8,13 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Acceptance criteria:** Sobrecarga conforme a especificação M6, documentação XML, testes especificados, implementados e executados com evidência de compilação e execução; compatibilidade preservada com `Translate(double, double)` e com os ciclos já validados. A conclusão técnica não implica aprovação arquitetural formal.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| O | 2026-12-09 | | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — sobrecarga Translate(DrawVector2D) e validação técnica | Geometry/DrawPoint2D.cs |
+| S | 2026-12-09 | 2026-12-09 | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — sobrecarga Translate(DrawVector2D) implementada; testes PVI-001–PVI-008 e validação local pendentes | Geometry/DrawPoint2D.cs |
 
-## Milestone M6 — Especificação de integração entre ponto e vetor
+## Milestone M6 — Especificação de integração entre ponto e vector
 
 **Work scope:** Especificar a semântica, API, invariantes, casos extremos, exemplos e plano de testes para a integração de `DrawPoint2D` com `DrawVector2D`, antes de modificar a implementação.
 
@@ -40,7 +40,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 ## Milestone M4 — DrawVector2D object specification
 
-**Work scope:** Documentar individualmente o conceito vetorial 2D, API, invariantes, política numérica, exceções, exemplos, limitações e cenários de teste, antes de implementar código.
+**Work scope:** Documentar individualmente o conceito vectorial 2D, API, invariantes, política numérica, exceções, exemplos, limitações e cenários de teste, antes de implementar código.
 
 **Acceptance criteria:** Documento `Geometry/Docs/DrawVector2D.md` criado com os requisitos técnicos, cenários e decisões abertas, e registos locais atualizados. A criação documental não é aprovação arquitetural nem validação de software.
 

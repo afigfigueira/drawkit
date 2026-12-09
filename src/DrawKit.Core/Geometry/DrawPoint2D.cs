@@ -153,6 +153,23 @@ public readonly struct DrawPoint2D : IEquatable<DrawPoint2D>
     }
 
     /// <summary>
+    /// Returns a new point translated by the given vector.
+    /// </summary>
+    /// <param name="displacement">
+    /// The translation in the point's coordinate frame.
+    /// </param>
+    /// <returns>
+    /// A translated point, leaving the point and vector unchanged.
+    /// </returns>
+    /// <exception cref="OverflowException">
+    /// A resulting coordinate cannot be represented as a finite double.
+    /// </exception>
+    public DrawPoint2D Translate(DrawVector2D displacement)
+    {
+        return Translate(displacement.X, displacement.Y);
+    }
+
+    /// <summary>
     /// Compares two points using an absolute tolerance per coordinate.
     /// </summary>
     /// <param name="other">
