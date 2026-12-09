@@ -8,6 +8,31 @@ Milestones e registos de trabalho em ordem inversa, datas em `YYYY-MM-DD`.
 
 A conclusão da criação documental ou do projeto não implica compilação, execução dos testes ou validação da biblioteca.
 
+## Milestone M12 — DrawPoint2D/DrawVector2D integration test implementation and static review
+
+**Work scope:** Implementar os cenários funcionais PVI-001 a PVI-007 em `Geometry/DrawPoint2DVectorIntegrationTests.cs` e documentar a respetiva revisão estática em entrega separada; PVI-008 é validado posteriormente por execução local.
+
+**Acceptance criteria:** Testes xUnit rastreáveis, coerentes com a sobrecarga `Translate(DrawVector2D)`; revisão documentada; nenhuma validação local presumida.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-09 | | | [DrawPoint2DVectorIntegrationTests.Review.md](Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md) — Revisão estática dos testes PVI | Geometry/Docs/DrawPoint2DVectorIntegrationTests.Review.md |
+| O | 2026-12-09 | | | [DrawPoint2DVectorIntegrationTests.cs](Geometry/DrawPoint2DVectorIntegrationTests.cs) — Implementação dos testes PVI | Geometry/DrawPoint2DVectorIntegrationTests.cs |
+
+## Milestone M11 — DrawPoint2D/DrawVector2D integration test specification
+
+**Work scope:** Especificar os oito cenários PVI-001 a PVI-008 de translação de um ponto por um vector, distinguindo testes unitários e verificação de integração local.
+
+**Acceptance criteria:** Matriz rastreável, dados e resultados esperados, exceções, limitação numérica, metodologia de teste e critérios de validação definidos antes da implementação C#.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawPoint2DVectorIntegrationTests.md](Geometry/Docs/DrawPoint2DVectorIntegrationTests.md) — Especificação dos testes PVI de DrawPoint2D/DrawVector2D | Geometry/Docs/DrawPoint2DVectorIntegrationTests.md |
+
 ## Milestone M10 — DrawVector2D example conformance implementation and static review
 
 **Work scope:** Implementar os seis testes EX-V2D-6.1–6.6 e documentar a revisão estática em entrega separada, após a especificação M9.
