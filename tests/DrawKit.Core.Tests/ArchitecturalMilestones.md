@@ -8,6 +8,31 @@ Milestones e registos de trabalho em ordem inversa, datas em `YYYY-MM-DD`.
 
 A conclusão da criação documental ou do projeto não implica compilação, execução dos testes ou validação da biblioteca.
 
+## Milestone M8 — DrawVector2D automated test implementation and static review
+
+**Work scope:** Implementar os testes unitários de V2D-001 a V2D-015 após a especificação e documentar uma revisão estática independente, em entregas separadas.
+
+**Acceptance criteria:** Testes xUnit rastreáveis, revisão documental concluída e distinção explícita de execução local pendente.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-09 | | | [DrawVector2DTests.Review.md](Geometry/Docs/DrawVector2DTests.Review.md) — Revisão estática dos testes de DrawVector2D | Geometry/Docs/DrawVector2DTests.Review.md |
+| O | 2026-12-09 | | | [DrawVector2DTests.cs](Geometry/DrawVector2DTests.cs) — Implementação dos testes de DrawVector2D | Geometry/DrawVector2DTests.cs |
+
+## Milestone M7 — DrawVector2D automated test specification
+
+**Work scope:** Especificar individualmente os cenários V2D-001 a V2D-017 do contrato público de DrawVector2D, distinguindo testes unitários e validação de integração.
+
+**Acceptance criteria:** Documento de especificação completo, com rastreabilidade e resultados esperados por cenário, limitações numéricas, convenções e critérios de execução; nenhuma implementação ou teste executado nesta entrega.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawVector2DTests.md](Geometry/Docs/DrawVector2DTests.md) — Especificação dos testes de DrawVector2D | Geometry/Docs/DrawVector2DTests.md |
+
 ## Milestone M6 — DrawPoint2D example conformance test implementation
 
 **Work scope:** Implementar os sete testes EX-P2D-6.1 a EX-P2D-6.7 em `Geometry/DrawPoint2DExamplesTests.cs`, após a especificação individual, e documentar a respetiva revisão estática.
