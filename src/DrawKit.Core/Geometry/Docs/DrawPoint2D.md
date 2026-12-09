@@ -23,9 +23,9 @@ A motivação inicial é dar uma representação estável às posições usadas 
 
 **Responsabilidades:** armazenar coordenadas; validar a construção; suportar igualdade exata; calcular distâncias; produzir pontos deslocados; expor uma representação textual estável; facilitar leitura e decomposição das coordenadas.
 
-**Fora do âmbito:** operações de renderização; conversão direta para `System.Windows.Point` ou `System.Drawing.Point`; transformação de coordenadas de ecrã; noção de viewport, orientação do eixo Y, escala ou unidades; comparação aproximada implícita; gestão de objetos mutáveis; operações próprias de vetores (normalização, produto escalar, etc.).
+**Fora do âmbito:** operações de renderização; conversão direta para `System.Windows.Point` ou `System.Drawing.Point`; transformação de coordenadas de ecrã; noção de viewport, orientação do eixo Y, escala ou unidades; comparação aproximada implícita; gestão de objetos mutáveis; operações próprias de vectores (normalização, produto escalar, etc.).
 
-As translações por componentes são conveniência geométrica inicial. Depois de especificar `DrawVector2D`, poderá ser acrescentada uma sobrecarga com vetor, sem criar dependência do núcleo em tipos WPF.
+As translações por componentes são conveniência geométrica inicial. Depois de especificar `DrawVector2D`, poderá ser acrescentada uma sobrecarga com vector, sem criar dependência do núcleo em tipos WPF.
 
 ## 3. Decisões de representação
 
@@ -33,7 +33,7 @@ As translações por componentes são conveniência geométrica inicial. Depois 
 - **Coordenadas:** `double`, **finitas** em toda a construção pública; rejeitar `double.NaN`, `double.PositiveInfinity` e `double.NegativeInfinity`.
 - **Propriedades:** `X` e `Y` têm apenas `get`; não existem métodos de mutação.
 - **Sem referenciais implícitos:** `(0,0)` não significa necessariamente canto inferior esquerdo do canvas. O significado do referencial é fornecido pelos consumidores.
-- **Sem operador `+`/`-` entre pontos nesta primeira versão:** ponto e vetor têm semânticas distintas; os operadores serão avaliados quando existir `DrawVector2D`.
+- **Sem operador `+`/`-` entre pontos nesta primeira versão:** ponto e vector têm semânticas distintas; os operadores serão avaliados quando existir `DrawVector2D`.
 - **Igualdade:** estrutural, componente a componente, com `double.Equals`, sem tolerância. Como os valores são finitos, não há casos `NaN`; `+0.0` e `-0.0` consideram-se iguais. `Equals`, `==` e `GetHashCode` devem ser coerentes.
 - **Concorrência:** instâncias são imutáveis e podem ser partilhadas sem sincronização.
 

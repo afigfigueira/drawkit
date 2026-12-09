@@ -13,20 +13,20 @@
 
 ## 1. Propósito e motivação
 
-`DrawVector2D` representa um **deslocamento ou uma grandeza vetorial livre** no plano euclidiano, com duas componentes `X` e `Y` expressas em `double`. Um vetor não é uma posição: não possui origem espacial fixa nem representa um elemento visual. A sua finalidade é suportar cálculos geométricos e, no futuro, compor deslocamentos de pontos e operações de desenho sem dependências de WPF, pixels, DPI ou janelas.
+`DrawVector2D` representa um **deslocamento ou uma grandeza vectorial livre** no plano euclidiano, com duas componentes `X` e `Y` expressas em `double`. Um vector não é uma posição: não possui origem espacial fixa nem representa um elemento visual. A sua finalidade é suportar cálculos geométricos e, no futuro, compor deslocamentos de pontos e operações de desenho sem dependências de WPF, pixels, DPI ou janelas.
 
 ## 2. Responsabilidades e exclusões
 
-**Responsabilidades:** expor componentes finitas, obter norma e norma ao quadrado, somar/subtrair vetores, obter o oposto, multiplicar por escalar, calcular produtos escalar e determinante 2D, comparar igualdade exata ou aproximada, decompor e formatar o valor.
+**Responsabilidades:** expor componentes finitas, obter norma e norma ao quadrado, somar/subtrair vectores, obter o oposto, multiplicar por escalar, calcular produtos escalar e determinante 2D, comparar igualdade exata ou aproximada, decompor e formatar o valor.
 
-**Fora do âmbito:** representar uma posição (`DrawPoint2D`), normalizar implicitamente todos os vetores, efetuar renderização, lidar com unidades físicas, transformar coordenadas de ecrã, armazenar um ponto de aplicação ou garantir uma orientação do eixo Y.
+**Fora do âmbito:** representar uma posição (`DrawPoint2D`), normalizar implicitamente todos os vectores, efetuar renderização, lidar com unidades físicas, transformar coordenadas de ecrã, armazenar um ponto de aplicação ou garantir uma orientação do eixo Y.
 
 ## 3. Decisões de representação e invariantes
 
 1. Tipo de valor **`readonly struct`** com `IEquatable<DrawVector2D>` e propriedades públicas de leitura `X`, `Y`.
 2. O construtor público recebe `double x, double y` e rejeita `NaN`, `+Infinity` e `-Infinity` com `ArgumentOutOfRangeException` identificando o parâmetro inválido.
-3. `default(DrawVector2D)` é válido e equivale ao vetor zero `(0, 0)`; uma propriedade estática `Zero` é uma conveniência para esse valor.
-4. Os métodos que **produzem um novo vetor** não podem devolver componentes não finitas: quando uma operação produz overflow, é lançada `OverflowException`.
+3. `default(DrawVector2D)` é válido e equivale ao vector zero `(0, 0)`; uma propriedade estática `Zero` é uma conveniência para esse valor.
+4. Os métodos que **produzem um novo vector** não podem devolver componentes não finitas: quando uma operação produz overflow, é lançada `OverflowException`.
 5. A instância é imutável; operações retornam novos valores.
 6. Igualdade exata baseada em `double.Equals` de ambas as componentes, em consonância com `DrawPoint2D`; `+0.0` e `-0.0` são iguais e geram códigos hash coerentes. `AlmostEquals` não altera `Equals` nem `GetHashCode`.
 7. Não existem estado global, referência a renderizadores ou convenções de unidades/píxeis implícitas.
@@ -74,13 +74,13 @@ Nesta versão, **não são disponibilizados** operadores aritméticos `+`, `-`, 
 |---|---|---|
 | `DrawVector2D(double x, double y)` | Guarda componentes finitas, preservando os valores representáveis | `ArgumentOutOfRangeException` se uma componente não for finita |
 | `X`, `Y` | Leitura, sem mutação | Nenhum |
-| `Zero` | Devolve o vetor `(0, 0)` | Nenhum |
+| `Zero` | Devolve o vector `(0, 0)` | Nenhum |
 
 ### 4.2. Comprimentos
 
-- `Length()` devolve $\sqrt{X^{2} + Y^{2}}$ **não negativo**, utilizando cálculo escalado (`Math.Hypot` se suportado e adequado no ambiente alvo, ou algoritmo equivalente) para evitar overflow evitável durante o quadrado das componentes. Mesmo para componentes finitas, a norma pode ser `+Infinity` se não couber num `double`. O vetor zero devolve `0`.
+- `Length()` devolve $\sqrt{X^{2} + Y^{2}}$ **não negativo**, utilizando cálculo escalado (`Math.Hypot` se suportado e adequado no ambiente alvo, ou algoritmo equivalente) para evitar overflow evitável durante o quadrado das componentes. Mesmo para componentes finitas, a norma pode ser `+Infinity` se não couber num `double`. O vector zero devolve `0`.
 - `LengthSquared()` devolve $X^{2} + Y^{2}$, permitindo `+Infinity` quando o quadrado exceder a gama representável, sem lançar exceção. Não promete evitar underflow de números muito pequenos.
-- Estas duas operações são **consultas escalares**, pelo que a regra de componentes finitas do vetor resultante não se aplica aos seus resultados.
+- Estas duas operações são **consultas escalares**, pelo que a regra de componentes finitas do vector resultante não se aplica aos seus resultados.
 
 ### 4.3. Produtos
 
@@ -88,7 +88,7 @@ Nesta versão, **não são disponibilizados** operadores aritméticos `+`, `-`, 
 - `Cross(other)` devolve $X * other.Y - Y * other.X$ (determinante escalar 2D, positivo para rotação anti-horária no referencial cartesiano usual).
 - Ambos os produtos podem, em casos extremos, devolver resultados não finitos devido a overflow ou cancelamento numérico, incluindo `NaN` se operações intermediárias envolverem infinitos opostos. **Não garantem aritmética robusta para extremos** nesta versão. Os testes deverão cobrir explicitamente essa limitação.
 
-### 4.4. Operações que devolvem vetores
+### 4.4. Operações que devolvem vectores
 
 | Membro | Resultado | Erros |
 |---|---|---|
@@ -97,7 +97,7 @@ Nesta versão, **não são disponibilizados** operadores aritméticos `+`, `-`, 
 | `Negate()` | $(-X, -Y)$ | Nenhum para componentes finitas |
 | `Scale(double factor)` | $(X * factor, Y * factor)$ | `ArgumentOutOfRangeException` se o fator não for finito; `OverflowException` se o produto produzir componente não finita |
 
-A escala por zero resulta sempre no vetor zero. A multiplicação pode perder precisão ou produzir subfluxo para zero, como é normal com `double`.
+A escala por zero resulta sempre no vector zero. A multiplicação pode perder precisão ou produzir subfluxo para zero, como é normal com `double`.
 
 ### 4.5. Igualdade e comparação aproximada
 
@@ -108,7 +108,7 @@ A escala por zero resulta sempre no vetor zero. A multiplicação pode perder pr
 
 ### 4.6. Desconstrução e apresentação
 
-- `Deconstruct(out double x, out double y)` devolve as componentes sem alterar o vetor.
+- `Deconstruct(out double x, out double y)` devolve as componentes sem alterar o vector.
 - `ToString()` devolve "$(X, Y)$" em cultura invariável e formato `G17`, reproduzindo a convenção de `DrawPoint2D`. Não se promete serialização JSON, CSV ou contrato de interoperabilidade.
 
 ## 5. Relação com DrawPoint2D
@@ -118,10 +118,10 @@ A escala por zero resulta sempre no vetor zero. A multiplicação pode perder pr
 Possíveis integrações futuras, após **documentação e entrega própria**:
 
 - `DrawPoint2D.Translate(DrawVector2D displacement)` para devolver um ponto transladado;
-- `DrawPoint2D` menos `DrawPoint2D` para obter um vetor;
-- operações de soma ponto + vetor, caso se justifiquem operadores tipados.
+- `DrawPoint2D` menos `DrawPoint2D` para obter um vector;
+- operações de soma ponto + vector, caso se justifiquem operadores tipados.
 
-A criação da especificação de vetor **não implica aprovação** destas assinaturas nem exige alterar o tipo de ponto já validado.
+A criação da especificação de vector **não implica aprovação** destas assinaturas nem exige alterar o tipo de ponto já validado.
 
 ## 6. Exemplos de utilização da API implementada
 
@@ -156,7 +156,7 @@ DrawVector2D scaled = first.Scale(2.0);     // (4, -2)
 DrawVector2D opposite = first.Negate();     // (-2, 1)
 ```
 
-### 6.4. Produtos escalar e vetorial 2D
+### 6.4. Produtos escalar e vectorial 2D
 
 ```csharp
 DrawVector2D east = new(1.0, 0.0);
@@ -190,8 +190,8 @@ DrawVector2D vector = new(1.0, 2.0);
 
 - A precisão e as exceções são definidas por membro; o uso de `double` não representa aritmética exata.
 - Um `readonly struct` não pode impedir que o resultado de operações escalares exceda `double.MaxValue`; os contratos de `Length`, `LengthSquared`, `Dot` e `Cross` distinguem explicitamente estes resultados.
-- `Cross` em 2D devolve **escalar**, não um vetor 3D.
-- Não há normalização (`Normalize`, `Normalized`, `TryNormalize`) nesta versão: é preciso decidir separadamente o comportamento de vetor zero, números subnormais, valores extremos e precisão.
+- `Cross` em 2D devolve **escalar**, não um vector 3D.
+- Não há normalização (`Normalize`, `Normalized`, `TryNormalize`) nesta versão: é preciso decidir separadamente o comportamento de vector zero, números subnormais, valores extremos e precisão.
 - Não há divisão por escalar, rotação, ângulo, projeção ou transformações de matrizes nesta versão.
 - A semântica geométrica de referencial, unidade e orientação dos eixos pertence ao consumidor.
 - Os produtos `Dot` e `Cross` não oferecem garantias de resultado finito ou de robustez numérica em casos extremos; melhorias exigem novo contrato e testes.
@@ -204,7 +204,7 @@ Os cenários V2D-001–V2D-015 foram cobertos por testes automatizados em `DrawK
 | ID | Cobertura | Critério principal |
 |---|---|---|
 | V2D-001 | Construção válida, coordenadas e imutabilidade | `X`, `Y` corretos; sem setters |
-| V2D-002 | `default` e `Zero` | Ambos iguais ao vetor zero |
+| V2D-002 | `default` e `Zero` | Ambos iguais ao vector zero |
 | V2D-003 | Componentes `NaN` e infinitas | `ArgumentOutOfRangeException` com parâmetro correto |
 | V2D-004 | `Length` em valores regulares e zero | Normas esperadas; resultado não negativo |
 | V2D-005 | `Length` com componentes extremas | Evita overflow intermediário desnecessário |
@@ -213,7 +213,7 @@ Os cenários V2D-001–V2D-015 foram cobertos por testes automatizados em `DrawK
 | V2D-008 | `Cross` | Orientação, antissimetria e casos colineares |
 | V2D-009 | `Add` e `Subtract` | Componentes corretas e imutabilidade |
 | V2D-010 | `Negate` e `Scale` | Oposto, fatores negativos e zero |
-| V2D-011 | Overflow vetorial e escala inválida | Exceções previstas |
+| V2D-011 | Overflow vectorial e escala inválida | Exceções previstas |
 | V2D-012 | Igualdade exata e operadores | Igualdade estrutural e simetria |
 | V2D-013 | `GetHashCode` | Valores iguais produzem hash igual |
 | V2D-014 | `AlmostEquals` | Tolerância válida, fronteiras e rejeição inválida |

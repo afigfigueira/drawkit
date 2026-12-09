@@ -73,12 +73,12 @@ A tabela apresenta um **plano de evolução**, não tipos já implementados nem 
 | Tipo candidato | Categoria | Responsabilidade prevista | Situação |
 |---|---|---|---|
 | `DrawPoint2D` | `readonly struct` | Representar uma posição 2D | Próxima especificação individual |
-| `DrawVector2D` | `readonly struct` | Representar deslocamentos e grandezas vetoriais 2D | Planeado |
+| `DrawVector2D` | `readonly struct` | Representar deslocamentos e grandezas vectoriais 2D | Planeado |
 | `DrawSegment2D` | A definir | Representar um segmento entre dois pontos | Planeado |
 | `DrawRectangle2D` | A definir | Representar uma região retangular | Planeado |
 | `DrawCircle2D` | A definir | Representar uma circunferência ou região circular, com semântica a decidir | Planeado |
 | `DrawPoint3D` | A definir | Representar uma posição 3D, se necessária | Extensão futura |
-| `DrawVector3D` | A definir | Representar vetores 3D, se necessários | Extensão futura |
+| `DrawVector3D` | A definir | Representar vectores 3D, se necessários | Extensão futura |
 
 Uma eventual `IGeometry` **não será introduzida por antecipação**: a necessidade de uma interface comum terá de ser demonstrada por contratos e consumidores concretos.
 

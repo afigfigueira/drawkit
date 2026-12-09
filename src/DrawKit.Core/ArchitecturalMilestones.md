@@ -2,6 +2,30 @@
 
 Registo de planeamento e execução do projeto. Milestones e registos de trabalho apresentados em **ordem inversa**. Datas em YYYY-MM-DD. Os estados `O`, `S`, `C` significam Open, Started e Completed; a conclusão de um registo não implica compilação, aprovação arquitetural ou validação funcional.
 
+## Milestone M7 — Implementação e validação da integração DrawPoint2D/DrawVector2D
+
+**Work scope:** Implementar a sobrecarga `DrawPoint2D.Translate(DrawVector2D)` após especificação, preparar testes PVI-001–PVI-008 no projeto de testes e reunir evidências da validação local em entregas distintas.
+
+**Acceptance criteria:** Sobrecarga conforme a especificação M6, documentação XML, testes especificados, implementados e executados com evidência de compilação e execução; compatibilidade preservada com `Translate(double, double)` e com os ciclos já validados. A conclusão técnica não implica aprovação arquitetural formal.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-09 | | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — sobrecarga Translate(DrawVector2D) e validação técnica | Geometry/DrawPoint2D.cs |
+
+## Milestone M6 — Especificação de integração entre ponto e vetor
+
+**Work scope:** Especificar a semântica, API, invariantes, casos extremos, exemplos e plano de testes para a integração de `DrawPoint2D` com `DrawVector2D`, antes de modificar a implementação.
+
+**Acceptance criteria:** Documento `Geometry/Docs/DrawPoint2DVectorIntegration.md` criado, com contrato e cenários PVI-001–PVI-008; registos locais atualizados. A conclusão não equivale à implementação ou aprovação arquitetural.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawPoint2DVectorIntegration.md](Geometry/Docs/DrawPoint2DVectorIntegration.md) — especificação criada | Geometry/Docs/DrawPoint2DVectorIntegration.md |
+
 ## Milestone M5 — DrawVector2D implementation and technical validation
 
 **Work scope:** Implementar `Geometry/DrawVector2D.cs` após a especificação, preparar os testes automatizados e analisar as evidências de compilação e execução local, em entregas separadas.
