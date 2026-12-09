@@ -14,12 +14,12 @@ A conclusão da criação documental ou do projeto não implica compilação, ex
 
 **Acceptance criteria:** Testes xUnit rastreáveis, revisão documental concluída e distinção explícita de execução local pendente.
 
-**Milestone Status:** Not Started
+**Milestone Status:** In Progress
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
 | O | 2026-12-09 | | | [DrawVector2DTests.Review.md](Geometry/Docs/DrawVector2DTests.Review.md) — Revisão estática dos testes de DrawVector2D | Geometry/Docs/DrawVector2DTests.Review.md |
-| O | 2026-12-09 | | | [DrawVector2DTests.cs](Geometry/DrawVector2DTests.cs) — Implementação dos testes de DrawVector2D | Geometry/DrawVector2DTests.cs |
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawVector2DTests.cs](Geometry/DrawVector2DTests.cs) — Implementação dos testes de DrawVector2D | Geometry/DrawVector2DTests.cs |
 
 ## Milestone M7 — DrawVector2D automated test specification
 
