@@ -6,9 +6,9 @@
 | Namespace | `DrawKit.Core.Geometry` |
 | Tipo proposto | `public readonly struct DrawVector2D : IEquatable<DrawVector2D>` |
 | Documento | `src/DrawKit.Core/Geometry/Docs/DrawVector2D.md` |
-| Implementação prevista | `src/DrawKit.Core/Geometry/DrawVector2D.cs` — **não criada** |
-| Estado | **Especificação criada; contrato sujeito a revisão; código, testes e validação pendentes** |
-| Milestone | `DrawKit.Core/ArchitecturalMilestones.md`, M4 |
+| Implementação | `src/DrawKit.Core/Geometry/DrawVector2D.cs` — criada na Entrega 23 e validada tecnicamente |
+| Estado | **Implementação concluída e validada tecnicamente; aprovação arquitetural formal pendente** |
+| Milestones | `DrawKit.Core/ArchitecturalMilestones.md`, M4 (especificação) e M5 (implementação e validação) |
 | Referências | [`README.md`](README.md), [`DrawPoint2D.md`](DrawPoint2D.md), [`CodingConventions.md`](../../../../Docs/CodingConventions.md) |
 
 ## 1. Propósito e motivação
@@ -33,7 +33,7 @@
 
 ## 4. Contrato público proposto
 
-O seguinte bloco representa **assinaturas documentais**, e não um ficheiro C# compilável:
+O seguinte bloco sintetiza as **assinaturas públicas implementadas**, mas constitui apenas documentação e não um ficheiro C# compilável:
 
 ```csharp
 namespace DrawKit.Core.Geometry;
@@ -66,7 +66,7 @@ public readonly struct DrawVector2D : IEquatable<DrawVector2D>
 }
 ```
 
-Nesta primeira versão, **não são propostos** operadores aritméticos `+`, `-`, `*` nem `/`; as operações são nomeadas para tornar explícitas as validações e a semântica. Operadores poderão ser ponderados após existir evidência de uso.
+Nesta versão, **não são disponibilizados** operadores aritméticos `+`, `-`, `*` nem `/`; as operações são nomeadas para tornar explícitas as validações e a semântica. Operadores poderão ser ponderados após existir evidência de uso.
 
 ### 4.1. Construção e propriedades
 
@@ -79,7 +79,7 @@ Nesta primeira versão, **não são propostos** operadores aritméticos `+`, `-`
 ### 4.2. Comprimentos
 
 - `Length()` devolve $\sqrt{X^{2} + Y^{2}}$ **não negativo**, utilizando cálculo escalado (`Math.Hypot` se suportado e adequado no ambiente alvo, ou algoritmo equivalente) para evitar overflow evitável durante o quadrado das componentes. Mesmo para componentes finitas, a norma pode ser `+Infinity` se não couber num `double`. O vetor zero devolve `0`.
-- `LengthSquared()` devolve `X*X + Y*Y`, permitindo `+Infinity` quando o quadrado exceder a gama representável, sem lançar exceção. Não promete evitar underflow de números muito pequenos.
+- `LengthSquared()` devolve $X^{2} + Y^{2}$, permitindo `+Infinity` quando o quadrado exceder a gama representável, sem lançar exceção. Não promete evitar underflow de números muito pequenos.
 - Estas duas operações são **consultas escalares**, pelo que a regra de componentes finitas do vetor resultante não se aplica aos seus resultados.
 
 ### 4.3. Produtos
@@ -123,9 +123,9 @@ Possíveis integrações futuras, após **documentação e entrega própria**:
 
 A criação da especificação de vetor **não implica aprovação** destas assinaturas nem exige alterar o tipo de ponto já validado.
 
-## 6. Exemplos de utilização previstos
+## 6. Exemplos de utilização da API implementada
 
-> **Atenção:** os exemplos seguintes são ilustrativos de uma API **ainda não implementada**. Não constituem evidência de compilação ou execução.
+> **Estado:** a API está implementada e os seis testes de conformidade EX-V2D-6.1–6.6 foram executados e aprovados na validação local da Entrega 29. Esses testes reproduzem operações e resultados; não compilam literalmente os blocos Markdown como programas autónomos.
 
 ### 6.1. Construção e componentes
 
@@ -197,9 +197,9 @@ DrawVector2D vector = new(1.0, 2.0);
 - Os produtos `Dot` e `Cross` não oferecem garantias de resultado finito ou de robustez numérica em casos extremos; melhorias exigem novo contrato e testes.
 - `Equals` é exato; uma comparação com tolerância não deve ser usada para chaves de dicionários por omissão.
 
-## 8. Estratégia de testes prevista
+## 8. Estratégia de testes e evidências obtidas
 
-Cada grupo deverá produzir casos `Fact` ou `Theory` e resultados esperados explícitos no futuro projeto de testes. Os identificadores são **planeamento documental**, não evidência de testes implementados.
+Os cenários V2D-001–V2D-015 foram cobertos por testes automatizados em `DrawKit.Core.Tests`, executados na validação da Entrega 29. V2D-016 foi verificado pela compilação .NET 10 e inspeção das dependências; V2D-017 foi verificado pela execução dos seis testes de conformidade dos exemplos. A tabela conserva a definição original dos critérios.
 
 | ID | Cobertura | Critério principal |
 |---|---|---|
@@ -229,22 +229,27 @@ Cada grupo deverá produzir casos `Fact` ou `Theory` e resultados esperados expl
 - A sua criação está registada em `CHANGELOG.md` e `ArchitecturalMilestones.md` do projeto.
 - **Não** se presume aprovação arquitetural, implementação ou validação funcional.
 
-### 9.2. Implementação futura (M5)
+### 9.2. Implementação e validação técnica (M5 — Completed)
 
-- `Geometry/DrawVector2D.cs` corresponderá ao contrato finalmente acordado, com documentação XML em todos os membros públicos.
-- Todos os valores construídos ou devolvidos como vetores respeitarão as invariantes.
-- As declarações C# usarão tipos explícitos e `new(...)` quando conveniente.
-- Testes terão especificação própria antes da implementação e serão executados no computador local, com relatório de evidência.
+- `Geometry/DrawVector2D.cs` foi implementado na Entrega 23 com documentação XML e contratos previstos em M4.
+- Os testes automatizados e respetivos exemplos foram documentados, implementados e revistos em entregas próprias.
+- A compilação local da Entrega 29 confirmou 0 erros e 0 avisos; os 70 testes da solução foram aprovados, incluindo 27 testes unitários e seis testes dos exemplos de `DrawVector2D`.
+- As invariantes de componentes finitas e as convenções C# são verificadas no âmbito dos testes e da revisão estática; a aprovação arquitetural formal é independente.
 
-### 9.3. Validação futura
+### 9.3. Evidência e limitações da validação
 
-- A compilação e testes não são realizados nesta entrega.
-- Só serão registados como aprovados mediante resultados de execução verificáveis.
-- A aprovação arquitetural é uma decisão separada da criação deste documento e da validação técnica.
+- A validação local da Entrega 29, registada na Entrega 30, utilizou o SDK .NET **10.0.403**, configuração **Debug**, com **0 erros**, **0 avisos** e **70/70 testes aprovados** na solução.
+- Desses 70 resultados, **33** pertencem a `DrawVector2D`: 27 testes unitários e seis testes de conformidade dos exemplos.
+- Evidência documental: [`2026-12-09-Delivery29.md`](../../../../Docs/ValidationEvidence/2026-12-09-Delivery29.md). Os relatórios brutos foram devolvidos pelo utilizador e não foram incorporados no arquivo oficial.
+- **Limitação:** os testes dos exemplos reproduzem as operações e resultados da secção 6, mas não compilam literalmente os blocos Markdown como programas autónomos.
+- A conclusão técnica de M5 não constitui aprovação arquitetural formal.
 
-## 10. Sequência prevista
+## 10. Sequência realizada e estado final
 
-1. Entrega 22 (`22-DrawKit.Core-06.zip`): presente especificação individual.
-2. Entrega futura: implementação de `DrawVector2D.cs`, após revisão do contrato.
-3. Entregas futuras: especificação, implementação e revisão dos testes de `DrawVector2D`.
-4. Execução no computador local, análise das evidências e conclusão dos milestones apenas quando os critérios forem satisfeitos.
+1. **Entrega 22 — `22-DrawKit.Core-06.zip`:** especificação individual; M4 concluído quanto à criação documental.
+2. **Entrega 23 — `23-DrawKit.Core-07.zip`:** implementação `DrawVector2D.cs`; M5 iniciado.
+3. **Entregas 24–29:** especificação, implementação e revisão estática dos testes V2D e dos seis exemplos.
+4. **Execução local da Entrega 29:** compilação .NET 10 e 70 testes aprovados na solução; evidência formalizada globalmente na Entrega 30.
+5. **Entrega 31 — `31-DrawKit.Core-08.zip`:** atualização do estado deste documento e conclusão formal de M5 (`S → C`).
+
+**Estado final:** `DrawVector2D` está implementado e validado tecnicamente no âmbito dos critérios V2D-001–V2D-017 e das evidências disponíveis. A aprovação arquitetural formal permanece uma decisão independente.
