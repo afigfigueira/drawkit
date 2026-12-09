@@ -8,6 +8,31 @@ Milestones e registos de trabalho em ordem inversa, datas em `YYYY-MM-DD`.
 
 A conclusão da criação documental ou do projeto não implica compilação, execução dos testes ou validação da biblioteca.
 
+## Milestone M10 — DrawVector2D example conformance implementation and static review
+
+**Work scope:** Implementar os seis testes EX-V2D-6.1–6.6 e documentar a revisão estática em entrega separada, após a especificação M9.
+
+**Acceptance criteria:** `DrawVector2DExamplesTests.cs` com seis casos rastreáveis; revisão documentada; ausência de pressupostos de compilação e execução local.
+
+**Milestone Status:** Not Started
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| O | 2026-12-09 | | | [DrawVector2DExamplesTests.Review.md](Geometry/Docs/DrawVector2DExamplesTests.Review.md) — Revisão estática dos testes dos exemplos de DrawVector2D | Geometry/Docs/DrawVector2DExamplesTests.Review.md |
+| O | 2026-12-09 | | | [DrawVector2DExamplesTests.cs](Geometry/DrawVector2DExamplesTests.cs) — Implementação dos testes dos exemplos de DrawVector2D | Geometry/DrawVector2DExamplesTests.cs |
+
+## Milestone M9 — DrawVector2D example conformance specification
+
+**Work scope:** Especificar individualmente a reprodução dos seis exemplos da secção 6 de `DrawVector2D.md`, no âmbito do critério V2D-017.
+
+**Acceptance criteria:** Matriz EX-V2D-6.1–6.6, resultados esperados, exceções, regras de isolamento e limitações, antes de implementação C#.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-09 | 2026-12-09 | 2026-12-09 | [DrawVector2DExamplesTests.md](Geometry/Docs/DrawVector2DExamplesTests.md) — Especificação dos testes dos exemplos de DrawVector2D | Geometry/Docs/DrawVector2DExamplesTests.md |
+
 ## Milestone M8 — DrawVector2D automated test implementation and static review
 
 **Work scope:** Implementar os testes unitários de V2D-001 a V2D-015 após a especificação e documentar uma revisão estática independente, em entregas separadas.
