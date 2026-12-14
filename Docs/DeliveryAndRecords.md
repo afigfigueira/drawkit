@@ -76,8 +76,12 @@ A Entrega 07 (`07-DrawKit.Core-04.zip`) é a última entrega válida antes da in
 
 A compilação e os testes serão executados no computador do utilizador. Os ficheiros `Build.log`, `Build.binlog`, `Tests.trx` e `ValidationSummary.md` constituem evidências a interpretar após a execução; não se regista `Validated` nem se concluem milestones de validação sem evidências.
 
-**Entrega 15:** registo de evidência da primeira execução local da Entrega 14, atualização do fluxo de validação e criação de `Scripts/RunValidation.bat` para invocação no CMD com `DeliveryId` parametrizável e preservação do código de saída. A associação aos relatórios originais faz-se pelo documento `Docs/ValidationEvidence/2026-12-02-Delivery14.md`.
+**Entrega 15:** registo de evidência da primeira execução local da Entrega 14, atualização do fluxo de validação e criação de [RunValidation.bat](Scripts/RunValidation.bat) para invocação no CMD com `DeliveryId` parametrizável e preservação do código de saída. A associação aos relatórios originais faz-se pelo documento [2026-12-02-Delivery14.md](Docs/ValidationEvidence/2026-12-02-Delivery14.md).
 
-**Entrega 20 (`20-DrawKit-08.zip`):** avaliação documental da execução local da Entrega 19 e conclusão do milestone global M6 com 37/37 testes aprovados, sem alterar o código, os testes ou os registos internos dos projetos. Evidência: `Docs/ValidationEvidence/2026-11-08-Delivery19.md`.
+**Entrega 20 (`20-DrawKit-08.zip`):** avaliação documental da execução local da Entrega 19 e conclusão do milestone global M6 com 37/37 testes aprovados, sem alterar o código, os testes ou os registos internos dos projetos. Evidência: [2026-12-08-Delivery19.md](Docs/ValidationEvidence/2026-12-08-Delivery19.md).
 
-**Entrega 30 (`30-DrawKit-09.zip`):** registo documental da execução local da Entrega 29 (.NET SDK 10.0.403; compilação sem erros/avisos; 70/70 testes aprovados, incluindo seis testes dos exemplos de `DrawVector2D`); criação e conclusão do milestone global M7. Preservados integralmente os ficheiros dos projetos e os scripts. Evidência: `Docs/ValidationEvidence/2026-12-09-Delivery29.md`.
+**Entrega 30 (`30-DrawKit-09.zip`):** registo documental da execução local da Entrega 29 (.NET SDK 10.0.403; compilação sem erros/avisos; 70/70 testes aprovados, incluindo seis testes dos exemplos de `DrawVector2D`); criação e conclusão do milestone global M7. Preservados integralmente os ficheiros dos projetos e os scripts. Evidência: [2026-12-09-Delivery29.md](Docs/ValidationEvidence/2026-12-09-Delivery29.md).
+
+## Entrega 37 — registo de validação local PVI
+
+`37-DrawKit-10.zip`: snapshot cumulativo da solução após receção e avaliação dos relatórios locais da Entrega 36. Criado [2026-12-14-Delivery36.md](Docs/ValidationEvidence/2026-12-14-Delivery36.md); concluído M8 global (validação da integração), sem modificar os ficheiros dos projetos nem antecipar o fecho de M7 local de `DrawKit.Core`.

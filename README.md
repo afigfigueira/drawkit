@@ -4,7 +4,7 @@ Solução C#/.NET 10 destinada a uma biblioteca gráfica extensível, motivada i
 
 ## Orientação arquitetural
 
-O futuro núcleo será independente da tecnologia de apresentação. Foi criado `DrawKit.Core`; continuam previstos `DrawKit.Drawing2D`, `DrawKit.Rendering.Wpf` e `DrawKit.Compatibility`. A biblioteca poderá evoluir para outros backends e desenho 3D. O primeiro backend gráfico previsto utiliza WPF e renderização híbrida vetorial/rasterizada.
+O futuro núcleo será independente da tecnologia de apresentação. Foi criado `DrawKit.Core`; continuam previstos `DrawKit.Drawing2D`, `DrawKit.Rendering.Wpf` e `DrawKit.Compatibility`. A biblioteca poderá evoluir para outros backends e desenho 3D. O primeiro backend gráfico previsto utiliza WPF e renderização híbrida vectorial/rasterizada.
 
 ## Estado atual
 
@@ -48,9 +48,9 @@ A Entrega 07 implementou `Geometry/DrawPoint2D.cs` em `DrawKit.Core`, mantendo c
 
 `14-DrawKit-05.zip`: criação de `Scripts/RunValidation.ps1`, atualização do procedimento e fecho do planeamento/implementação global M5.
 
-`15-DrawKit-06.zip`: registo formal de evidências da execução local da Entrega 14 e criação de `Scripts/RunValidation.bat` para execução por CMD.
+`15-DrawKit-06.zip`: registo formal de evidências da execução local da Entrega 14 e criação de [RunValidation.bat](Scripts/RunValidation.bat) para execução por CMD.
 
-A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execução local da Entrega 14 foi recebida e analisada; ver `Docs/ValidationEvidence/2026-12-02-Delivery14.md`. A conclusão global de M6 e o critério de integração P2D-017 permanecem pendentes. O novo launcher BAT ainda não foi executado localmente.
+A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execução local da Entrega 14 foi recebida e analisada; ver [2026-12-02-Delivery14.md](Docs/ValidationEvidence/2026-12-02-Delivery14.md). A conclusão global de M6 e o critério de integração P2D-017 permanecem pendentes. O novo launcher BAT ainda não foi executado localmente.
 
 `16-DrawKit-07.zip`: revisão estática de conformidade dos exemplos de DrawPoint2D; validação funcional P2D-017 pendente.
 
@@ -64,6 +64,12 @@ A antiga `08-DrawKit.Core-05.zip` está excluída da sequência oficial. A execu
 
 ## Estado atualizado — Entrega 30
 
-A Entrega 29 foi compilada e testada no computador local com .NET SDK 10.0.403: 0 erros, 0 avisos e **70/70 testes aprovados**, incluindo seis testes de conformidade dos exemplos de `DrawVector2D`. A Entrega 30 regista formalmente esta evidência em `Docs/ValidationEvidence/2026-12-09-Delivery29.md` e conclui M7 global. Os testes reproduzem os exemplos, mas não compilam literalmente os blocos Markdown. A conclusão de M5 do projeto `DrawKit.Core` fica reservada para a próxima entrega desse âmbito.
+A Entrega 29 foi compilada e testada no computador local com .NET SDK 10.0.403: 0 erros, 0 avisos e **70/70 testes aprovados**, incluindo seis testes de conformidade dos exemplos de `DrawVector2D`. A Entrega 30 regista formalmente esta evidência em [2026-12-09-Delivery29.md](Docs/ValidationEvidence/2026-12-09-Delivery29.md) e conclui M7 global. Os testes reproduzem os exemplos, mas não compilam literalmente os blocos Markdown. A conclusão de M5 do projeto `DrawKit.Core` fica reservada para a próxima entrega desse âmbito.
 
 `30-DrawKit-09.zip`: registo da terceira validação local e conclusão de M7 global; código, testes e scripts inalterados.
+
+## Estado atualizado — Entrega 37
+
+A Entrega 36 foi compilada e testada no computador local com SDK .NET 10.0.403: **0 erros, 0 avisos e 81/81 testes aprovados**, incluindo **11/11 da integração `DrawPoint2D.Translate(DrawVector2D)`**. A previsão anterior de 12 execuções PVI foi corrigida com base nos resultados e na contagem do código de testes. A configuração `net10.0` e os ficheiros relevantes não apresentam dependências de WPF; os limites desta conclusão constam do relatório da evidência.
+
+`37-DrawKit-10.zip`: registo da quarta validação local e conclusão de M8 global; código e registos dos projetos inalterados. A conclusão de M7 local de `DrawKit.Core` fica reservada para entrega própria.

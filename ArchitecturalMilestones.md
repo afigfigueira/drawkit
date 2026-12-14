@@ -18,6 +18,18 @@ Este registo acompanha o trabalho planeado e realizado na solução DrawKit. Os 
 
 A conclusão do trabalho não implica aprovação arquitetural, compilação nem validação de código.
 
+## Milestone M8 — Local validation evidence for DrawPoint2D/DrawVector2D integration
+
+**Work scope:** Receber e analisar os resultados da Entrega 36, confirmar os testes de integração PVI e o critério PVI-008 (compilação e ausência de dependências de renderização no núcleo), e registar a diferença entre a contagem prevista e a efetiva. Sem alterar os milestones locais de `DrawKit.Core`.
+
+**Acceptance criteria:** Relatórios locais efetivamente recebidos; build e testes verificáveis; onze resultados PVI aprovados; configuração e dependências inspecionadas; identidade dos ficheiros essenciais confirmada; limitações explicitadas.
+
+**Milestone Status:** Completed
+
+| #Status | Order Date | Start Date | Completion Date | Document | Path |
+|---|---|---|---|---|---|
+| C | 2026-12-14 | 2026-12-14 | 2026-12-14 | [2026-12-14-Delivery36.md](Docs/ValidationEvidence/2026-12-14-Delivery36.md) — Receção e avaliação da compilação e 81 testes aprovados da Entrega 36, incluindo PVI-008 | Docs/ValidationEvidence/2026-12-14-Delivery36.md |
+
 ## Milestone M7 — Local validation evidence for DrawVector2D
 
 **Work scope:** Receber e analisar os relatórios da execução da Entrega 29, verificar a compilação, o conjunto de testes de `DrawVector2D` e os seis exemplos V2D-017, sem alterar os registos locais de `DrawKit.Core`.

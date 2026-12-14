@@ -83,7 +83,7 @@ Se a política de execução impedir o script, ajustar a política apenas no pro
 
 Depois da execução, verificar `ValidationSummary.md`, `Build.console.log` e `Tests.console.log`, além dos relatórios MSBuild/TRX. O resumo identifica os contadores `total`, `passed` e `failed` do TRX quando disponíveis, mas não substitui a sua análise. Um erro de compilação bloqueia deliberadamente os testes.
 
-A primeira execução local do script PowerShell foi realizada para a Entrega 14. Os resultados efetivos estão documentados em `Docs/ValidationEvidence/2026-11-08-Delivery14.md`. A validação do launcher BAT da Entrega 15 permanece por executar.
+A primeira execução local do script PowerShell foi realizada para a Entrega 14. Os resultados efetivos estão documentados em [2026-12-02-Delivery14.md](ValidationEvidence/2026-12-02-Delivery14.md). A validação do launcher BAT da Entrega 15 permanece por executar.
 
 ## 6. Recolha e análise de evidências
 
@@ -136,3 +136,9 @@ Os testes de exemplos verificam operações reproduzidas, não compilam diretame
 A execução local da Entrega 29 foi analisada: SDK .NET 10.0.403, compilação Debug com zero erros e avisos, 70/70 testes aprovados, incluindo os seis `DrawVector2DExamplesTests`, e código de saída global `0`. Evidência em [2026-12-09-Delivery29.md](ValidationEvidence/2026-12-09-Delivery29.md).
 
 Esta evidência permite concluir o milestone global M7 da análise de resultados de `DrawVector2D`. Os testes de exemplos reproduzem as operações documentadas, **sem compilação literal dos blocos Markdown**. A atualização do milestone local M5 de `DrawKit.Core` será efetuada numa entrega própria desse projeto.
+
+## 13. Quarta evidência — Integração DrawPoint2D/DrawVector2D
+
+A execução local da Entrega 36 foi recebida e analisada: SDK .NET 10.0.403, compilação Debug sem erros ou avisos, **81/81 testes aprovados**, dos quais **11/11 da integração PVI**, com código de saída global `0`. Os detalhes, a rastreabilidade de PVI-001–PVI-008 e a inspeção de ausência de dependências gráficas no núcleo estão documentados em [2026-12-14-Delivery36.md](ValidationEvidence/2026-12-14-Delivery36.md).
+
+A contagem anterior de 12 execuções PVI era uma previsão incorreta: são seis `[Fact]` e cinco casos parametrizados `[InlineData]` em dois `[Theory]`, perfazendo 11. Esta evidência conclui **M8 global**. O milestone M7 próprio de `DrawKit.Core` permanece por fechar numa entrega separada desse âmbito.
