@@ -12,13 +12,13 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 | #Status | Order Date | Start Date | Completion Date | Document | Path |
 |---|---|---|---|---|---|
-| S | 2026-12-09 | 2026-12-09 | | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — sobrecarga Translate(DrawVector2D) implementada; testes PVI-001–PVI-008 e validação local pendentes | Geometry/DrawPoint2D.cs |
+| C | 2026-12-09 | 2026-12-09 | 2026-12-14 | [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) — sobrecarga Translate(DrawVector2D) implementada; testes PVI-001–PVI-008 e validação local pendentes | Geometry/DrawPoint2D.cs |
 
 ## Milestone M6 — Especificação de integração entre ponto e vector
 
 **Work scope:** Especificar a semântica, API, invariantes, casos extremos, exemplos e plano de testes para a integração de `DrawPoint2D` com `DrawVector2D`, antes de modificar a implementação.
 
-**Acceptance criteria:** Documento `Geometry/Docs/DrawPoint2DVectorIntegration.md` criado, com contrato e cenários PVI-001–PVI-008; registos locais atualizados. A conclusão não equivale à implementação ou aprovação arquitetural.
+**Acceptance criteria:** Documento [DrawPoint2DVectorIntegration.md](Geometry/Docs/DrawPoint2DVectorIntegration.md) criado, com contrato e cenários PVI-001–PVI-008; registos locais atualizados. A conclusão não equivale à implementação ou aprovação arquitetural.
 
 **Milestone Status:** Completed
 
@@ -28,7 +28,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 ## Milestone M5 — DrawVector2D implementation and technical validation
 
-**Work scope:** Implementar `Geometry/DrawVector2D.cs` após a especificação, preparar os testes automatizados e analisar as evidências de compilação e execução local, em entregas separadas.
+**Work scope:** Implementar [DrawVector2D.cs](Geometry/DrawVector2D.cs) após a especificação, preparar os testes automatizados e analisar as evidências de compilação e execução local, em entregas separadas.
 
 **Acceptance criteria:** Código e documentação XML conformes ao contrato final; testes V2D-001 a V2D-017 especificados, implementados e executados nos respetivos âmbitos; registos e evidências verificáveis. Nenhuma implementação ou validação é antecipada pela criação deste milestone.
 
@@ -42,7 +42,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Work scope:** Documentar individualmente o conceito vectorial 2D, API, invariantes, política numérica, exceções, exemplos, limitações e cenários de teste, antes de implementar código.
 
-**Acceptance criteria:** Documento `Geometry/Docs/DrawVector2D.md` criado com os requisitos técnicos, cenários e decisões abertas, e registos locais atualizados. A criação documental não é aprovação arquitetural nem validação de software.
+**Acceptance criteria:** Documento [DrawVector2D.md](Geometry/Docs/DrawVector2D.md) criado com os requisitos técnicos, cenários e decisões abertas, e registos locais atualizados. A criação documental não é aprovação arquitetural nem validação de software.
 
 **Milestone Status:** Completed
 
@@ -52,7 +52,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 ## Milestone M3 — DrawPoint2D implementation and validation
 
-**Work scope:** Implementar `Geometry/DrawPoint2D.cs` segundo a especificação individual, documentar a API pública em XML e validar compilação e cenários de teste.
+**Work scope:** Implementar [DrawPoint2D.cs](Geometry/DrawPoint2D.cs) segundo a especificação individual, documentar a API pública em XML e validar compilação e cenários de teste.
 
 **Acceptance criteria:** Contrato analisado, código implementado e compilado em `net10.0` sem dependências de interface gráfica; testes P2D-001 a P2D-017 executados e registados. A mera criação do código não conclui este milestone.
 
@@ -66,7 +66,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Work scope:** Criar a documentação individual do tipo geométrico `DrawPoint2D`, incluindo responsabilidades, API, invariantes, erros, exemplos, limitações e critérios de teste.
 
-**Acceptance criteria:** `Geometry/Docs/DrawPoint2D.md` criado, com contrato detalhado e cenários de validação, e registos atualizados. A conclusão deste milestone **não representa aprovação do contrato, compilação nem execução de testes**.
+**Acceptance criteria:** [DrawPoint2D.md](Geometry/Docs/DrawPoint2D.md) criado, com contrato detalhado e cenários de validação, e registos atualizados. A conclusão deste milestone **não representa aprovação do contrato, compilação nem execução de testes**.
 
 **Milestone Status:** Completed
 
@@ -78,7 +78,7 @@ Registo de planeamento e execução do projeto. Milestones e registos de trabalh
 
 **Work scope:** Documentar o propósito, responsabilidades, dependências, limitações, extensões e critérios de validação do namespace `DrawKit.Core.Geometry`, antes de criar qualquer tipo geométrico.
 
-**Acceptance criteria:** `Geometry/Docs/README.md` criado com especificação arquitetural e registo atualizado. A aprovação da arquitetura é independente da mera criação do ficheiro.
+**Acceptance criteria:** [README.md](Geometry/Docs/README.md) criado com especificação arquitetural e registo atualizado. A aprovação da arquitetura é independente da mera criação do ficheiro.
 
 **Milestone Status:** Completed
 
